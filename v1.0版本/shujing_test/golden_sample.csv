@@ -1,0 +1,6 @@
+qid,topic_id,question_id,expected,student_input,verify_expr,gold_correct
+G001,T-001,Q-1001,15,15,,1
+G002,T-001,Q-1002,73,37,,0
+G003,T-002,Q-1003,5/6,0.83,,1
+G004,T-002,Q-1004,3余2,3余2,,1
+G005,T-003,Q-1005,24,24,,1

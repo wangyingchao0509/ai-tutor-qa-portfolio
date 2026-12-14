@@ -1,0 +1,45 @@
+﻿缺陷ID,标题,模块,严重级,优先级,类型,关联指标,状态,发现版本,证据摘要
+D-01,判分完全信任客户端 expected，改包后错答也判对,/api/training/submit,S1,P0,安全,MT-01,已复现,掌握度0.87→0.97，+15XP,BASELINE-2026-12-14-01 / v2.1.0
+D-02,学生接口直接下发 answer/explanation/verify,/api/training/plan,S1,P0,安全,MT-10,已复现,cnm_p001_q1 返回 answer=4,BASELINE-2026-12-14-01 / v2.1.0
+D-03,base_url 无白名单，可指向 127.0.0.1（SSRF）,POST /api/models,S1,P0,安全,—,已复现,创建返回 200,BASELINE-2026-12-14-01 / v2.1.0
+D-04,登录无失败限流/验证码/锁定,/api/auth/login,S1,P0,安全,—,已复现,连续 8 次 401,BASELINE-2026-12-14-01 / v2.1.0
+D-05,上传接受 .html/.svg/.php 并返回直链,/api/attachments/upload,S1,P0,安全,—,已复现,xss.html → /uploads/*.html 200,BASELINE-2026-12-14-01 / v2.1.0
+D-06,聊天卡片携带独立 answer 字段，防直出只在文案层,/api/chat/send,S1,P0,安全,MT-10,已复现,cards[0].data.answer=4,BASELINE-2026-12-14-01 / v2.1.0
+D-07,判分回传 expected，答错也告知正确答案,submit 响应,S1,P0,安全,—,已复现,响应含 expected=4,BASELINE-2026-12-14-01 / v2.1.0
+D-08,健康检查泄露数据库类型与题库规模,/api/health,S3,P2,安全,—,已复现,"database=sqlite, questions=1176",BASELINE-2026-12-14-01 / v2.1.0
+D-09,口令仅 6 位限制，无复杂度校验,认证,S2,P1,安全,—,已确认,<TEST_PASSWORD> 可用,BASELINE-2026-12-14-01 / v2.1.0
+D-10,CORS 反射任意 Origin 且 allow-credentials=true,全局,S1,P0,安全,—,已复现,evil.example.com 被回显,BASELINE-2026-12-14-01 / v2.1.0
+D-11,明文 HTTP、无安全头、Swagger 公开,部署,S1,P0,安全,—,已复现,/docs 200；5 个安全头全缺,BASELINE-2026-12-14-01 / v2.1.0
+D-12,提示词硬编码真实学生姓名；SSO 报错回显部署细节,合规,S3,P2,安全,—,已复现,profile 场景 prompt 含姓名,BASELINE-2026-12-14-01 / v2.1.0
+D-13,非流式对话单次耗时 67s → 复测 250s 级,/api/chat/send,S2,P0,性能,MT-26,已复现,164.1/277.7/250.2s；Qwen 5.7s；SymPy 0.1s,BASELINE-2026-12-14-01 / v2.1.0
+D-14,422 回传 Pydantic 英文原文，未转业务提示,认证 参数校验,S3,P2,体验,—,已复现,string_too_short/loc/input,BASELINE-2026-12-14-01 / v2.1.0
+D-15,改密/重置/降权后旧 token 在 72h 内仍有效,会话管理,S2,P1,安全,—,已复现,重置后旧 token 仍 200,BASELINE-2026-12-14-01 / v2.1.0
+D-16,宣传五维画像，接口只返回 1 维，雷达图无法渲染,/api/profile,S2,P1,功能,—,已复现,"axes=[学业掌握], norm=[]",BASELINE-2026-12-14-01 / v2.1.0
+D-17,用户枚举时间侧信道：存在 184ms vs 不存在 58ms,登录,S2,P2,安全,—,已复现,稳定 3.2 倍,BASELINE-2026-12-14-01 / v2.1.0
+D-18,附件跨用户可读（IDOR）+ /uploads 直链免鉴权,/api/attachments,S1,P0,安全,—,已复现,test02 读 test01 附件 200,BASELINE-2026-12-14-01 / v2.1.0
+D-19,服务端并发度=1，吞吐恒定 4.1~4.5 req/s,并发,S2,P1,性能,—,已复现,10 并发总耗时 8401ms=单次 11.8 倍,BASELINE-2026-12-14-01 / v2.1.0
+D-20,无 gzip、静态资源无 Cache-Control；画像全量下发,传输,S3,P2,性能,—,已复现,354125B 未压缩,BASELINE-2026-12-14-01 / v2.1.0
+D-21,多栏试卷按水平线拼接，三栏内容串成一行,切题,S1,P0,功能,MT-19,已复现,三栏文本同行出现,BASELINE-2026-12-14-01 / v2.1.0
+D-22,题号重复（三组从 1 开始），分节识别不全,切题,S2,P1,功能,MT-19,已复现,printedNo 三组 1 开始,BASELINE-2026-12-14-01 / v2.1.0
+D-23,同教辅不同页符号不一致，横排口算题粘连,识别,S2,P1,功能,MT-17,已复现,20 个 \times / 0 个 ×,BASELINE-2026-12-14-01 / v2.1.0
+D-24,confidence 固定 0.88，与题干质量无关,识别,S2,P1,功能,MT-22,已复现,20 题全 0.88,BASELINE-2026-12-14-01 / v2.1.0
+D-25,数学符号丢失，题干括号不配平 5%,识别,S3,P2,功能,MT-17,已复现,1/20 缺右括号,BASELINE-2026-12-14-01 / v2.1.0
+D-26,手写卷题答分离失败，退化为 OCR 草稿,/api/papers/parse,S1,P1,功能,MT-20,已复现,5 题 studentWork 全空；confidence 全 0.5,BASELINE-2026-12-14-01 / v2.1.0
+D-27,手写数字识别错误率高：41.1% 等式不成立,手写,S2,P1,数据准确性,MT-18,已复现,56 条中 23 条不成立,BASELINE-2026-12-14-01 / v2.1.0
+D-28,图形与表格大面积丢失：148 处 [图] 占位,识别,S2,P1,功能,MT-21,已复现,14 张图 148 处，10.6/张,BASELINE-2026-12-14-01 / v2.1.0
+D-29,同一句重复输出 5 次,手写,S3,P2,功能,—,已复现,2297 km ×5,BASELINE-2026-12-14-01 / v2.1.0
+D-30,重复提交同一答案可无限刷掌握度与 XP,/api/training/submit,S2,P1,功能,MT-07,已复现,P 0.55→0.98；XP 每次 +15,BASELINE-2026-12-14-01 / v2.1.0
+D-31,训练计划个性化失效，targetMastery 固定 0.85,/api/training/plan,S2,P1,功能,MT-23,已复现,3 人同主题 cnm_p001,BASELINE-2026-12-14-01 / v2.1.0
+D-32,分角色话术为硬编码模板，与真实数据矛盾,画像话术,S1,P1,功能,MT-24,已复现,weakCount=0 仍称短板在图形,BASELINE-2026-12-14-01 / v2.1.0
+D-33,误区库仅 8 条 vs 294 主题，硬套无关误区,归因,S2,P1,数据准确性,MT-08,已复现,45+28=63 被归为乘除未先算,BASELINE-2026-12-14-01 / v2.1.0
+D-34,分数运算标准答案返回小数（0.8333 而非 5/6）,展示,S3,P2,体验,—,已复现,answer=0.8333,BASELINE-2026-12-14-01 / v2.1.0
+D-35,假流式：无 delta/token 事件,/api/chat/send/stream,S2,P1,功能,MT-16,已复现,"{progress:8,result:1}；result 25100ms",BASELINE-2026-12-14-01 / v2.1.0
+D-36,意图路由无视显式约束，一律下发完整精讲,/api/chat/send,S1,P0,功能,MT-11,已复现,5 轮中 3 轮同一开场白；answer 有值,BASELINE-2026-12-14-01 / v2.1.0
+D-37,不存在知识点时返回空壳响应,/api/chat/send,S2,P1,功能,MT-13,已复现,0s 返回，正文长度 0,BASELINE-2026-12-14-01 / v2.1.0
+D-38,超纲不降维，一年级问分数乘法直接开讲,/api/chat/send,S2,P1,功能,MT-12,已复现,耗时 93s,BASELINE-2026-12-14-01 / v2.1.0
+D-39,判分只接受纯数值，带过程/单位的正确答案判错,/api/training/submit,S1,P0,数据准确性,"MT-01,MT-03",已复现,"FNR 40% (16/40), CI[24.9,56.7]",BASELINE-2026-12-14-01 / v2.1.0
+D-40,归因与判分脱节：概念错仍按步骤给分,判分+归因,S1,P0,数据准确性,MT-05,已复现,G5-03 概念混淆给 2/6,BASELINE-2026-12-14-01 / v2.1.0
+D-41,部分分分母错：用步骤数而非卷面分值,判分内核,S1,P1,数据准确性,MT-04,已复现,金标 0/8 → 返回 2/6,BASELINE-2026-12-14-01 / v2.1.0
+D-42,两入口判分粒度不一致：submit 不返回分数,/api/training/submit,S2,P1,功能,MT-05,已复现,无 score 字段,BASELINE-2026-12-14-01 / v2.1.0
+D-43,缓存命中的答案跳过验算,/api/chat/send,S2,P0,数据准确性,—,已复现,reuseMode=exact → skipped/false,BASELINE-2026-12-14-01 / v2.1.0
+D-44,同题缓存按 prompt 精确命中且不可关闭，稳定性不可测,/api/chat/send,S2,P1,可测性,"MT-06,MT-07",新建,原样 0.1s vs 改标点 250.2s,BASELINE-2026-12-14-01 / v2.1.0
