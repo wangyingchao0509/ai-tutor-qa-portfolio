@@ -54,3 +54,8 @@ python ai_metrics.py grading --results grading_results_20261215.csv
 - 系统判分 `submit` 只返回 `correct: true/false`，`partial` 7 条按“非 correct”计入（见《金标准数据集说明》§4）。
 - 样本量限制：n=90，一致率 95% 置信区间 72.7–89.5；FPR 负例仅 50 条，0% 不能证明 ≤0.5%（GD-03/GD-04）。
 - 副产物：本次判分写入 `test05` 画像（判分专用账号）；未触碰 `test01` 与真实姓名账号；旧 `grading_results.csv` 未被覆盖。
+
+## 5. 关联证据附件
+
+16 条假阴性（金标 correct 但系统判 False）已导出为 D-39 证据附件，见
+`03-缺陷/附件/D-39_假阴性16条_20261215.csv` 与 `03-缺陷/附件/D-39_证据说明_20261215.md`。
