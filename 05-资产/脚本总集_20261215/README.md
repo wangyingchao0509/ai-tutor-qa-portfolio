@@ -10,8 +10,8 @@
 | --- | --- | --- | --- | --- |
 | 自动化用例 + 评测 + 造数 | `shujing_test/` | 16（15 py + pytest.ini） | 3024 | 原样复制（v1.1，含 AR-01~04 修复） |
 | 题库规则工具 | `题库工具/` | 3 py | 763 | 原样复制 |
-| 本轮临时脚本（12-15） | `本轮临时脚本/` | 5 py + 1 sh | 650 | 按 12-15 实跑逻辑整理 |
-| **合计** | — | **25** | **4437** | — |
+| 本轮临时脚本（12-15） | `本轮临时脚本/` | 6 py + 1 sh | 785 | 按 12-15 实跑逻辑整理 |
+| **合计** | — | **26** | **4572** | — |
 
 其余复现入口不重复复制：`../reproduce.sh`（一键只读复现）、`../requirements.txt`（依赖清单）、`../脚本索引.md`（15 个核心脚本的详细契约）。
 
@@ -48,7 +48,7 @@
 | `make_casebook.py` | 272 | 生成《小学数学题库测试用例集》xlsx |
 | `make_deliverables.py` | 135 | 从测试方案 md 抽取用例/缺陷表生成 xlsx |
 
-### 2.3 `本轮临时脚本/` —— 2026-12-15 轮（5 py + 1 sh，650 行）
+### 2.3 `本轮临时脚本/` —— 2026-12-15 轮（6 py + 1 sh，785 行）
 
 本轮为「admin 解阻塞 + G-07 切默认模型 + 金标准复跑/证据归档」，当时用一次性 heredoc 执行，现整理为可复跑脚本；**逻辑与实跑一致，结果见 `../../02-执行/复测记录_20261215.md` 与 `../../03-缺陷/附件/`**。
 
@@ -59,6 +59,7 @@
 | `export_d39_fn.py` | 从 golden_100 + grading_results 导出 D-39 假阴性 16 条 CSV | 仅写本地文件 | 标准库 |
 | `probe_logs_endpoints.py` | S-14：探测 4 个候选日志端点（全 404） | 只读 | 标准库 |
 | `g10_model_unavailable_probe.py` | G-10：创建不可达模型→显式指定 model_id 发对话→读降级字段→删除探针模型 | 临时建/删 1 个模型、发 1 次对话；需 `--yes` | 标准库 |
+| `ocr_cer_eval.py` | MT-17：读取人工真值与 ocr_results.json，算 raw/norm/bag 三套 CER | 仅读文件、写 CSV | 标准库 |
 | `verify_fingerprints.sh` | 复核 D-39 附件及关联文件指纹（6 文件 SHA-256 + MD5 + 行数） | 只读 | `shasum`/`md5` |
 
 **安全约定**：所有口令/token 均从环境变量读取（`SHUJING_ADMIN_PASSWORD`、`SHUJING_TEST_PASSWORD`、`SHUJING_STUDENT_PASSWORD`、`SHUJING_TOKEN`），脚本内**不硬编码**任何口令、token、内网地址值；输出的证据 JSON 不含 `base_url`、`api_key`、对话全文。
