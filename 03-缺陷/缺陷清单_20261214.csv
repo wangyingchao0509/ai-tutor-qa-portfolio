@@ -45,3 +45,4 @@ D-43,缓存命中的答案跳过验算,/api/chat/send,S2,P0,数据准确性,—,
 D-44,同题缓存按 prompt 精确命中且不可关闭，稳定性不可测,/api/chat/send,S2,P1,可测性,"MT-06,MT-07",新建,BASELINE-2026-12-14-01 / v2.1.0,原样 0.1s vs 改标点 250.2s
 D-45,默认模型不唯一：两个 LLM 同时 is_default=true（回归）,/api/models,S2,P1,功能,MT-23,已复现,BASELINE-2026-12-14-01 / v2.1.0,11 个→12 个 llmModels；defaultLlmId 仅指 litellm_deepseek_v4_flash；opencode_deepseek_v41_flash created_at 2026-12-04
 D-46,学生账号可读取模型配置（含内网网关地址）,GET /api/models,S2,P1,安全,—,已复现,BASELINE-2026-12-14-01 / v2.1.0,test01 HTTP 200，返回 12 模型完整字段含 base_url=http://llm-gateway.example.com:8983/v1
+D-47,省略 model_id 时走硬编码默认 Qwen，系统默认模型切换对对话不生效,/api/chat/send,S2,P1,功能,MT-23,已复现,BASELINE-2026-12-14-01 / v2.1.0,defaultLlmId=deepseek 时 test03 省略 model_id 仍返回 modelId=litellm_qwen38_27b（142.1s）；切 qwen 后 7.77s 返回 qwen
