@@ -74,20 +74,21 @@
 | 项 | 说明 |
 | --- | --- |
 | Python | 3.9+；`shujing_test/` 依赖 `requests`、`pytest`、`openpyxl`（造数/报告脚本），`题库工具/` 依赖 `openpyxl`；`本轮临时脚本/` 纯标准库 |
-| 被测环境 | `SHUJING_BASE_URL`，默认 `http://demo.example.com`（测试环境） |
+| 被测环境 | `SHUJING_BASE_URL`，默认占位地址 `http://demo.example.com`（真实测试环境地址不公开，由使用者通过环境变量指定） |
 | 数据文件 | 脚本运行时读取同目录的数据（如 `golden_100.csv`）；本快照仅含脚本，数据请到 `v1.0版本/shujing_test/` 或 `05-资产/金标准与判分复跑_20261215/` 取 |
 | 执行顺序建议 | 只读校验（`ai_metrics.py selftest`、`run_eval.py grading --dry-run`、`pytest --collect-only`）→ 判分（test05）→ 对话/识别/性能（先确认独占窗口） |
 
 ## 4. 敏感信息与脱敏
 
-- 全量扫描：无 `eyJ...` token、无 admin 口令；**既有测试脚本**（`shujing_test/`）中硬编码的仅有测试账号固定口令 `<TEST_PASSWORD>`（`test01`–`test06`，测试环境约定）与随机探针口令 `Probe123!x`，不含任何管理员口令。12-15 新增的 `本轮临时脚本/` 全部从环境变量读取口令，不硬编码。
-- 真实姓名/非测试前缀学生账号：所有脚本均不引用、不访问该账号。
-- 目标地址 `demo.example.com` 为测试环境地址，已在基线文档公开，脚本保留默认值以便复现。
+- 全量扫描：无 `eyJ...` token、无 admin 口令；**既有测试脚本**（`shujing_test/`）中硬编码的仅有测试账号固定口令占位符 `<TEST_PASSWORD>`（`test01`–`test06`，真实口令不公开）与随机探针口令 `Probe123!x`，不含任何管理员口令。12-15 新增的 `本轮临时脚本/` 全部从环境变量读取口令，不硬编码。
+- 真实姓名/学号/内部用户 ID：统一替换为「某学生」/ `<STUDENT_NO>` / `learner_usr_xxxxxxxxxx`；所有脚本均不引用、不访问非测试前缀账号。
+- 目标地址：统一以占位域名 `demo.example.com` 表示（默认 `http://demo.example.com`），真实环境通过 `SHUJING_BASE_URL` 覆盖；真实地址见项目方内部基线文档，不在本仓库公开。
+- **2026-12-16 脱敏补漏**：12-15 快照入库时有遗漏，本轮已清理并重算 `MANIFEST.sha256`——`shujing_test/` 10 个脚本同步为已脱敏的 `v1.0版本/shujing_test/` 源（IP/口令/姓名/学号/内部 ID 占位化，个人绝对路径改为相对定位），`本轮临时脚本/` 4 个脚本的默认地址改占位域名。
 
 ## 5. 与 05-资产 的关系
 
 - 本目录是**按轮次冻结的脚本快照**（与 `金标准与判分复跑_20261215/` 同性质），附 `MANIFEST.sha256` 可逐文件核对。
-- `shujing_test/` 的 15 个脚本与 `v1.0版本/shujing_test/` 当前版本逐字节一致（见 MANIFEST 对照）；后续如修脚本，须先改源、在 `资产审计记录.md` 记 AR 单，再重打快照。
+- `shujing_test/` 中除 `ai_scorecard.py`（本快照为 12-03 的 207 行冻结版；源已按 385 口径更新为 229 行）外，其余 14 个脚本与 `v1.0版本/shujing_test/` 当前版本逐字节一致（2026-12-16 脱敏清理后复核）；后续如修脚本，须先改源、在 `资产审计记录.md` 记 AR 单，再重打快照。
 - 复核命令：
 
 ```bash
