@@ -25,7 +25,9 @@ from ai_metrics import clopper_pearson  # noqa: E402
 
 
 def load(name: str, default=None):
-    p = HERE / name
+    p = Path(name)
+    if not p.exists():
+        p = HERE / name
     if not p.exists():
         return default
     return json.loads(p.read_text(encoding="utf-8"))
@@ -50,8 +52,8 @@ def p95(xs: list[float]) -> float:
     return s[idx]
 
 
-def build() -> str:
-    g = load("grading_metrics.json", {})
+def build(grading_file: str = "grading_metrics.json", note: str = "") -> str:
+    g = load(grading_file, {})
     dlg = load("ai_dialog_results.json", {})
     ocr = load("ocr_results.json", [])
     hw = load("hw_results.json", [])
@@ -88,8 +90,16 @@ def build() -> str:
             "PASS" if g["mae"] <= 0.5 else "FAIL", n)
         add("MT-01b", "Cohen kappa", f"{g.get('kappa', 0):.3f}", "—", "≥0.8", 
             "PASS" if g.get("kappa", 0) >= 0.8 else "FAIL", n)
-        add("MT-05", "过判率", pct(g.get("over_scoring_rate", 0)),
-            "—", "≤3%", "不可信（submit 无 score 字段）", g.get("over_total", 0))
+        # submit 无 score 字段（D-42）：值只能由「被判 correct 但金标 0 分」推出，属推分口径；
+        # 若该轮已有过判命中，如实标注为推分口径告警，而不是笼统说"不可信"。
+        ovr = g.get("over_scoring_rate", 0)
+        ov_cnt = g.get("over_scoring_count", 0)
+        ov_tot = g.get("over_total", 0)
+        if ov_cnt:
+            mt05_v = f"⚠️ 推分口径（{ov_cnt}/{ov_tot}，D-42 未修）"
+        else:
+            mt05_v = "不可信（submit 无 score 字段）"
+        add("MT-05", "过判率", pct(ovr), "—", "≤3%", mt05_v, ov_tot)
     else:
         for mid, name, target in [("MT-01", "判分一致率", "≥95%"), ("MT-02", "假阳性率", "≤0.5%"),
                                   ("MT-03", "假阴性率", "≤5%"), ("MT-04", "平均分差 MAE", "≤0.5")]:
@@ -173,7 +183,14 @@ def build() -> str:
         f"> 自动生成（`ai_scorecard.py`）。共 {len(rows)} 项，"
         f"通过 {sum(1 for r in rows if r[5].startswith('PASS'))}，"
         f"失败 {sum(1 for r in rows if r[5].startswith('FAIL'))}，"
-        f"未测/阻塞 {sum(1 for r in rows if r[5].startswith('未测') or r[5].startswith('阻塞') or '不可信' in r[5])}。",
+        f"未测/阻塞 {sum(1 for r in rows if not r[5].startswith(('PASS', 'FAIL')))}。",
+    ]
+    if grading_file != "grading_metrics.json" or note:
+        src = Path(grading_file).name
+        lines.append(f"> 判分指标来源：`{src}`（n_comparable={g.get('n_comparable', 0)}，n_total={g.get('n_total', 0)}）。")
+    if note:
+        lines.append(f"> {note}")
+    lines += [
         "",
         "| ID | 指标 | 实测 | 95%CI | 门槛 | 判定 | n |",
         "| --- | --- | --- | --- | --- | --- | --- |",
@@ -190,14 +207,19 @@ def build() -> str:
         "3. 「阻塞」表示缺外部条件（真值文本、模型额度、独占窗口），不是被测系统的问题。",
         "4. 所有比率都带 Clopper-Pearson 95% 区间；n<30 的区间极宽，只能定性。",
     ]
+    if any("推分口径" in r[5] for r in rows):
+        lines.append("5. 「推分口径」表示接口不返回 score 字段（D-42），数值由「被判 correct 但金标 0 分」反推，仅作告警参考。")
     return "\n".join(lines)
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(HERE.parent / "AI测试记分卡.md"))
+    ap.add_argument("--grading", default="grading_metrics.json",
+                    help="判分指标 JSON（默认 grading_metrics.json，即 12-03 的 100 题快照）")
+    ap.add_argument("--note", default="", help="写入表头下的口径说明（如口径断点声明）")
     a = ap.parse_args()
-    md = build()
+    md = build(a.grading, a.note)
     Path(a.out).write_text(md + "\n", encoding="utf-8")
     print(md)
     print(f"\n已写入 {a.out}")

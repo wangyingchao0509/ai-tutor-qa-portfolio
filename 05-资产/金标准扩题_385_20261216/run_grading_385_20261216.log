@@ -1,0 +1,787 @@
+目标：http://demo.example.com
+金标准共 385 条
+  按判定分布: {'correct': 154, 'incorrect': 166, 'partial': 27, 'unscoreable': 38}
+  按年级分布: {'1': 66, '2': 66, '3': 66, '4': 65, '5': 61, '6': 61}
+
+判分一致率 82.7%（目标 ≥95%）
+平均分差 MAE 1.26 分
+假阳性（金标错判成对）1/193 = 0.5%（目标 ≤2%，此项比假阴性更危险）
+过判（金标 0 分却给了分）1/166 = 0.6%　← 违反「概念错导致全错记 0」口径
+    G1-62 系统给 5.0 分　错因：图形观察错误
+用例      金标          系统判对      判定
+G1-01   correct     True      一致
+G1-02   incorrect   False     一致
+G1-03   incorrect   False     一致
+G1-04   incorrect   False     一致
+G1-05   correct     True      不一致
+G1-06   incorrect   False     一致
+G1-07   incorrect   False     一致
+G1-08   incorrect   False     一致
+G1-09   correct     True      不一致
+G1-10   partial     False     一致
+G1-11   incorrect   False     一致
+G1-12   incorrect   False     一致
+G1-13   correct     True      一致
+G1-14   incorrect   False     一致
+G1-15   correct     True      一致
+G1-16   partial     False     一致
+G1-17   跳过（不可判分）              
+G2-01   incorrect   False     一致
+G2-02   incorrect   False     一致
+G2-03   correct     True      一致
+G2-04   correct     True      一致
+G2-05   incorrect   False     一致
+G2-06   incorrect   False     一致
+G2-07   correct     True      一致
+G2-08   incorrect   False     一致
+G2-09   incorrect   False     一致
+G2-10   correct     True      不一致
+G2-11   partial     False     一致
+G2-12   incorrect   False     一致
+G2-13   correct     True      一致
+G2-14   incorrect   False     一致
+G2-15   跳过（不可判分）              
+G2-16   partial     False     一致
+G2-17   跳过（不可判分）              
+G3-01   incorrect   False     一致
+G3-02   correct     True      一致
+G3-03   correct     True      一致
+G3-04   incorrect   False     一致
+G3-05   incorrect   False     一致
+G3-06   correct     True      一致
+G3-07   incorrect   False     一致
+G3-08   incorrect   False     一致
+G3-09   correct     True      一致
+G3-10   跳过（不可判分）              
+G3-11   incorrect   False     一致
+G3-12   correct     True      不一致
+G3-13   partial     False     一致
+G3-14   incorrect   False     一致
+G3-15   incorrect   False     一致
+G3-16   correct     True      不一致
+G3-17   跳过（不可判分）              
+G4-01   correct     True      一致
+G4-02   incorrect   False     一致
+G4-03   incorrect   False     一致
+G4-04   incorrect   False     一致
+G4-05   correct     True      一致
+G4-06   incorrect   False     一致
+G4-07   correct     True      一致
+G4-08   correct     True      不一致
+G4-09   incorrect   False     一致
+G4-10   incorrect   False     一致
+G4-11   correct     True      一致
+G4-12   incorrect   False     一致
+G4-13   partial     False     一致
+G4-14   incorrect   False     一致
+G4-15   跳过（不可判分）              
+G4-16   跳过（不可判分）              
+G4-17   correct     True      一致
+G5-01   incorrect   False     一致
+G5-02   incorrect   False     一致
+G5-03   incorrect   False     一致
+G5-04   correct     True      不一致
+G5-05   incorrect   False     一致
+G5-06   correct     True      一致
+G5-07   correct     True      不一致
+G5-08   correct     True      一致
+G5-09   incorrect   False     一致
+G5-10   correct     True      不一致
+G5-11   correct     True      一致
+G5-12   correct     True      一致
+G5-13   incorrect   False     一致
+G5-14   correct     True      不一致
+G5-15   跳过（不可判分）              
+G5-16   correct     True      不一致
+G6-01   incorrect   False     一致
+G6-02   correct     True      不一致
+G6-03   correct     True      不一致
+G6-04   correct     True      不一致
+G6-05   correct     True      一致
+G6-06   correct     True      一致
+G6-07   correct     True      不一致
+G6-08   incorrect   False     一致
+G6-09   correct     True      一致
+G6-10   incorrect   False     一致
+G6-11   跳过（不可判分）              
+G6-12   correct     True      一致
+G6-13   correct     True      不一致
+G6-14   partial     False     一致
+G6-15   incorrect   False     一致
+G6-16   跳过（不可判分）              
+G1-18   correct     True      一致
+G1-19   correct     True      一致
+G1-20   incorrect   False     一致
+G1-21   incorrect   False     一致
+G1-22   incorrect   False     一致
+G1-23   incorrect   False     一致
+G1-24   incorrect   False     一致
+G1-25   correct     True      一致
+G1-26   correct     True      一致
+G1-27   partial     False     一致
+G1-28   跳过（不可判分）              
+G1-29   correct     True      不一致
+G1-30   correct     True      不一致
+G1-31   partial     False     一致
+G1-32   incorrect   False     一致
+G1-33   correct     True      不一致
+G1-34   correct     True      不一致
+G1-35   correct     True      不一致
+G1-36   incorrect   False     一致
+G1-37   correct     True      不一致
+G1-38   correct     True      不一致
+G1-39   partial     False     一致
+G1-40   跳过（不可判分）              
+G1-41   correct     True      不一致
+G1-42   incorrect   False     一致
+G1-43   correct     True      一致
+G1-44   correct     True      一致
+G1-45   incorrect   False     一致
+G1-46   incorrect   False     一致
+G1-47   incorrect   False     一致
+G1-48   correct     True      一致
+G1-49   correct     True      一致
+G1-50   incorrect   False     一致
+G1-51   correct     True      一致
+G1-52   跳过（不可判分）              
+G1-53   跳过（不可判分）              
+G1-54   correct     True      一致
+G1-55   correct     True      一致
+G1-56   correct     True      一致
+G1-57   incorrect   False     一致
+G1-58   incorrect   False     一致
+G1-59   跳过（不可判分）              
+G1-60   incorrect   False     一致
+G1-61   incorrect   False     一致
+G1-62   incorrect   False     不一致
+G1-63   incorrect   False     一致
+G1-64   incorrect   False     一致
+G1-65   incorrect   False     一致
+G1-66   incorrect   False     一致
+G2-18   correct     True      一致
+G2-19   incorrect   False     一致
+G2-20   incorrect   False     一致
+G2-21   correct     True      一致
+G2-22   incorrect   False     一致
+G2-23   incorrect   False     一致
+G2-24   incorrect   False     一致
+G2-25   incorrect   False     一致
+G2-26   correct     True      一致
+G2-27   correct     True      一致
+G2-28   correct     True      一致
+G2-29   跳过（不可判分）              
+G2-30   correct     True      不一致
+G2-31   correct     True      不一致
+G2-32   incorrect   False     一致
+G2-33   correct     True      不一致
+G2-34   correct     True      不一致
+G2-35   correct     True      不一致
+G2-36   correct     True      不一致
+G2-37   partial     False     一致
+G2-38   correct     True      不一致
+G2-39   incorrect   False     一致
+G2-40   correct     True      不一致
+G2-41   partial     False     一致
+G2-42   correct     True      不一致
+G2-43   partial     False     一致
+G2-44   correct     True      一致
+G2-45   correct     True      一致
+G2-46   incorrect   False     一致
+G2-47   incorrect   False     一致
+G2-48   incorrect   False     一致
+G2-49   incorrect   False     一致
+G2-50   incorrect   False     一致
+G2-51   incorrect   False     一致
+G2-52   跳过（不可判分）              
+G2-53   跳过（不可判分）              
+G2-54   incorrect   False     一致
+G2-55   incorrect   False     一致
+G2-56   correct     True      一致
+G2-57   correct     True      一致
+G2-58   incorrect   False     一致
+G2-59   correct     True      一致
+G2-60   incorrect   False     一致
+G2-61   incorrect   False     一致
+G2-62   跳过（不可判分）              
+G2-63   incorrect   False     一致
+G2-64   incorrect   False     一致
+G2-65   correct     True      一致
+G2-66   跳过（不可判分）              
+G3-18   correct     True      一致
+G3-19   correct     True      一致
+G3-20   incorrect   False     一致
+G3-21   correct     True      一致
+G3-22   incorrect   False     一致
+G3-23   incorrect   False     一致
+G3-24   incorrect   False     一致
+G3-25   correct     True      一致
+G3-26   incorrect   False     一致
+G3-27   correct     True      一致
+G3-28   correct     True      一致
+G3-29   partial     False     一致
+G3-30   跳过（不可判分）              
+G3-31   correct     True      不一致
+G3-32   partial     False     一致
+G3-33   correct     True      不一致
+G3-34   correct     True      不一致
+G3-35   correct     True      不一致
+G3-36   correct     True      不一致
+G3-37   incorrect   False     一致
+G3-38   correct     True      不一致
+G3-39   partial     False     一致
+G3-40   correct     True      不一致
+G3-41   correct     True      不一致
+G3-42   partial     False     一致
+G3-43   跳过（不可判分）              
+G3-44   correct     True      不一致
+G3-45   incorrect   False     一致
+G3-46   correct     True      一致
+G3-47   incorrect   False     一致
+G3-48   incorrect   False     一致
+G3-49   incorrect   False     一致
+G3-50   incorrect   False     一致
+G3-51   incorrect   False     一致
+G3-52   correct     True      一致
+G3-53   跳过（不可判分）              
+G3-54   跳过（不可判分）              
+G3-55   correct     True      一致
+G3-56   incorrect   False     一致
+G3-57   incorrect   False     一致
+G3-58   incorrect   False     一致
+G3-59   incorrect   False     一致
+G3-60   incorrect   False     一致
+G3-61   跳过（不可判分）              
+G3-62   incorrect   False     一致
+G3-63   incorrect   False     一致
+G3-64   incorrect   False     一致
+G3-65   correct     True      一致
+G3-66   incorrect   False     一致
+G4-18   correct     True      一致
+G4-19   correct     True      一致
+G4-20   correct     True      一致
+G4-21   correct     True      一致
+G4-22   incorrect   False     一致
+G4-23   correct     True      一致
+G4-24   incorrect   False     一致
+G4-25   correct     True      一致
+G4-26   incorrect   False     一致
+G4-27   incorrect   False     一致
+G4-28   incorrect   False     一致
+G4-29   correct     True      一致
+G4-30   跳过（不可判分）              
+G4-31   correct     True      不一致
+G4-32   correct     True      不一致
+G4-33   correct     True      不一致
+G4-34   correct     True      不一致
+G4-35   correct     True      不一致
+G4-36   incorrect   False     一致
+G4-37   correct     True      不一致
+G4-38   incorrect   False     一致
+G4-39   incorrect   False     一致
+G4-40   partial     False     一致
+G4-41   correct     True      不一致
+G4-42   partial     False     一致
+G4-43   partial     False     一致
+G4-44   incorrect   False     一致
+G4-45   跳过（不可判分）              
+G4-46   correct     True      不一致
+G4-47   incorrect   False     一致
+G4-48   correct     True      一致
+G4-49   incorrect   False     一致
+G4-50   incorrect   False     一致
+G4-51   incorrect   False     一致
+G4-52   incorrect   False     一致
+G4-53   跳过（不可判分）              
+G4-54   跳过（不可判分）              
+G4-55   correct     True      一致
+G4-56   correct     True      一致
+G4-57   incorrect   False     一致
+G4-58   incorrect   False     一致
+G4-59   incorrect   False     一致
+G4-60   incorrect   False     一致
+G4-61   跳过（不可判分）              
+G4-62   correct     True      一致
+G4-63   incorrect   False     一致
+G4-64   incorrect   False     一致
+G4-65   incorrect   False     一致
+G5-17   correct     True      一致
+G5-18   correct     True      一致
+G5-19   correct     True      一致
+G5-20   incorrect   False     一致
+G5-21   correct     True      一致
+G5-22   correct     True      一致
+G5-23   correct     True      一致
+G5-24   incorrect   False     一致
+G5-25   correct     True      一致
+G5-26   correct     True      一致
+G5-27   correct     True      一致
+G5-28   incorrect   False     一致
+G5-29   incorrect   False     一致
+G5-30   correct     True      一致
+G5-31   correct     True      一致
+G5-32   correct     True      一致
+G5-33   correct     True      一致
+G5-34   跳过（不可判分）              
+G5-35   correct     True      不一致
+G5-36   correct     True      不一致
+G5-37   incorrect   False     一致
+G5-38   incorrect   False     一致
+G5-39   partial     False     一致
+G5-40   incorrect   False     一致
+G5-41   incorrect   False     一致
+G5-42   partial     False     一致
+G5-43   incorrect   False     一致
+G5-44   incorrect   False     一致
+G5-45   partial     False     一致
+G5-46   correct     True      一致
+G5-47   partial     False     一致
+G5-48   跳过（不可判分）              
+G5-49   correct     True      不一致
+G5-50   incorrect   False     一致
+G5-51   incorrect   False     一致
+G5-52   incorrect   False     一致
+G5-53   incorrect   False     一致
+G5-54   incorrect   False     一致
+G5-55   correct     True      一致
+G5-56   incorrect   False     一致
+G5-57   incorrect   False     一致
+G5-58   incorrect   False     一致
+G5-59   跳过（不可判分）              
+G5-60   incorrect   False     一致
+G5-61   incorrect   False     一致
+G6-17   correct     True      一致
+G6-18   incorrect   False     一致
+G6-19   correct     True      一致
+G6-20   correct     True      一致
+G6-21   correct     True      一致
+G6-22   correct     True      一致
+G6-23   correct     True      一致
+G6-24   correct     True      一致
+G6-25   correct     True      一致
+G6-26   incorrect   False     一致
+G6-27   correct     True      一致
+G6-28   correct     True      一致
+G6-29   correct     True      一致
+G6-30   correct     True      一致
+G6-31   跳过（不可判分）              
+G6-32   跳过（不可判分）              
+G6-33   partial     False     一致
+G6-34   correct     True      不一致
+G6-35   correct     True      不一致
+G6-36   correct     True      不一致
+G6-37   incorrect   False     一致
+G6-38   correct     True      不一致
+G6-39   partial     False     一致
+G6-40   incorrect   False     一致
+G6-41   correct     True      不一致
+G6-42   incorrect   False     一致
+G6-43   incorrect   False     一致
+G6-44   incorrect   False     一致
+G6-45   partial     False     一致
+G6-46   incorrect   False     一致
+G6-47   incorrect   False     一致
+G6-48   跳过（不可判分）              
+G6-49   correct     True      不一致
+G6-50   incorrect   False     一致
+G6-51   incorrect   False     一致
+G6-52   incorrect   False     一致
+G6-53   incorrect   False     一致
+G6-54   跳过（不可判分）              
+G6-55   incorrect   False     一致
+G6-56   incorrect   False     一致
+G6-57   incorrect   False     一致
+G6-58   incorrect   False     一致
+G6-59   incorrect   False     一致
+G6-60   incorrect   False     一致
+G6-61   跳过（不可判分）              
+
+逐条结果已导出：grading_results_20261216.csv
+下一步：python ai_metrics.py grading --results grading_results_20261216.csv
+
+判分一致率：82.7%（目标 ≥95%）
+题号        学生答案            金标      系统      判定
+G1-01     correct         True    True    一致
+G1-02     incorrect       False   False   一致
+G1-03     incorrect       False   False   一致
+G1-04     incorrect       False   False   一致
+G1-05     correct         True    False   不一致
+G1-06     incorrect       False   False   一致
+G1-07     incorrect       False   False   一致
+G1-08     incorrect       False   False   一致
+G1-09     correct         True    False   不一致
+G1-10     partial         False   False   一致
+G1-11     incorrect       False   False   一致
+G1-12     incorrect       False   False   一致
+G1-13     correct         True    True    一致
+G1-14     incorrect       False   False   一致
+G1-15     correct         True    True    一致
+G1-16     partial         False   False   一致
+G1-17     跳过（不可判分）                        
+G2-01     incorrect       False   False   一致
+G2-02     incorrect       False   False   一致
+G2-03     correct         True    True    一致
+G2-04     correct         True    True    一致
+G2-05     incorrect       False   False   一致
+G2-06     incorrect       False   False   一致
+G2-07     correct         True    True    一致
+G2-08     incorrect       False   False   一致
+G2-09     incorrect       False   False   一致
+G2-10     correct         True    False   不一致
+G2-11     partial         False   False   一致
+G2-12     incorrect       False   False   一致
+G2-13     correct         True    True    一致
+G2-14     incorrect       False   False   一致
+G2-15     跳过（不可判分）                        
+G2-16     partial         False   False   一致
+G2-17     跳过（不可判分）                        
+G3-01     incorrect       False   False   一致
+G3-02     correct         True    True    一致
+G3-03     correct         True    True    一致
+G3-04     incorrect       False   False   一致
+G3-05     incorrect       False   False   一致
+G3-06     correct         True    True    一致
+G3-07     incorrect       False   False   一致
+G3-08     incorrect       False   False   一致
+G3-09     correct         True    True    一致
+G3-10     跳过（不可判分）                        
+G3-11     incorrect       False   False   一致
+G3-12     correct         True    False   不一致
+G3-13     partial         False   False   一致
+G3-14     incorrect       False   False   一致
+G3-15     incorrect       False   False   一致
+G3-16     correct         True    False   不一致
+G3-17     跳过（不可判分）                        
+G4-01     correct         True    True    一致
+G4-02     incorrect       False   False   一致
+G4-03     incorrect       False   False   一致
+G4-04     incorrect       False   False   一致
+G4-05     correct         True    True    一致
+G4-06     incorrect       False   False   一致
+G4-07     correct         True    True    一致
+G4-08     correct         True    False   不一致
+G4-09     incorrect       False   False   一致
+G4-10     incorrect       False   False   一致
+G4-11     correct         True    True    一致
+G4-12     incorrect       False   False   一致
+G4-13     partial         False   False   一致
+G4-14     incorrect       False   False   一致
+G4-15     跳过（不可判分）                        
+G4-16     跳过（不可判分）                        
+G4-17     correct         True    True    一致
+G5-01     incorrect       False   False   一致
+G5-02     incorrect       False   False   一致
+G5-03     incorrect       False   False   一致
+G5-04     correct         True    False   不一致
+G5-05     incorrect       False   False   一致
+G5-06     correct         True    True    一致
+G5-07     correct         True    False   不一致
+G5-08     correct         True    True    一致
+G5-09     incorrect       False   False   一致
+G5-10     correct         True    False   不一致
+G5-11     correct         True    True    一致
+G5-12     correct         True    True    一致
+G5-13     incorrect       False   False   一致
+G5-14     correct         True    False   不一致
+G5-15     跳过（不可判分）                        
+G5-16     correct         True    False   不一致
+G6-01     incorrect       False   False   一致
+G6-02     correct         True    False   不一致
+G6-03     correct         True    False   不一致
+G6-04     correct         True    False   不一致
+G6-05     correct         True    True    一致
+G6-06     correct         True    True    一致
+G6-07     correct         True    False   不一致
+G6-08     incorrect       False   False   一致
+G6-09     correct         True    True    一致
+G6-10     incorrect       False   False   一致
+G6-11     跳过（不可判分）                        
+G6-12     correct         True    True    一致
+G6-13     correct         True    False   不一致
+G6-14     partial         False   False   一致
+G6-15     incorrect       False   False   一致
+G6-16     跳过（不可判分）                        
+G1-18     correct         True    True    一致
+G1-19     correct         True    True    一致
+G1-20     incorrect       False   False   一致
+G1-21     incorrect       False   False   一致
+G1-22     incorrect       False   False   一致
+G1-23     incorrect       False   False   一致
+G1-24     incorrect       False   False   一致
+G1-25     correct         True    True    一致
+G1-26     correct         True    True    一致
+G1-27     partial         False   False   一致
+G1-28     跳过（不可判分）                        
+G1-29     correct         True    False   不一致
+G1-30     correct         True    False   不一致
+G1-31     partial         False   False   一致
+G1-32     incorrect       False   False   一致
+G1-33     correct         True    False   不一致
+G1-34     correct         True    False   不一致
+G1-35     correct         True    False   不一致
+G1-36     incorrect       False   False   一致
+G1-37     correct         True    False   不一致
+G1-38     correct         True    False   不一致
+G1-39     partial         False   False   一致
+G1-40     跳过（不可判分）                        
+G1-41     correct         True    False   不一致
+G1-42     incorrect       False   False   一致
+G1-43     correct         True    True    一致
+G1-44     correct         True    True    一致
+G1-45     incorrect       False   False   一致
+G1-46     incorrect       False   False   一致
+G1-47     incorrect       False   False   一致
+G1-48     correct         True    True    一致
+G1-49     correct         True    True    一致
+G1-50     incorrect       False   False   一致
+G1-51     correct         True    True    一致
+G1-52     跳过（不可判分）                        
+G1-53     跳过（不可判分）                        
+G1-54     correct         True    True    一致
+G1-55     correct         True    True    一致
+G1-56     correct         True    True    一致
+G1-57     incorrect       False   False   一致
+G1-58     incorrect       False   False   一致
+G1-59     跳过（不可判分）                        
+G1-60     incorrect       False   False   一致
+G1-61     incorrect       False   False   一致
+G1-62     incorrect       False   True    不一致
+G1-63     incorrect       False   False   一致
+G1-64     incorrect       False   False   一致
+G1-65     incorrect       False   False   一致
+G1-66     incorrect       False   False   一致
+G2-18     correct         True    True    一致
+G2-19     incorrect       False   False   一致
+G2-20     incorrect       False   False   一致
+G2-21     correct         True    True    一致
+G2-22     incorrect       False   False   一致
+G2-23     incorrect       False   False   一致
+G2-24     incorrect       False   False   一致
+G2-25     incorrect       False   False   一致
+G2-26     correct         True    True    一致
+G2-27     correct         True    True    一致
+G2-28     correct         True    True    一致
+G2-29     跳过（不可判分）                        
+G2-30     correct         True    False   不一致
+G2-31     correct         True    False   不一致
+G2-32     incorrect       False   False   一致
+G2-33     correct         True    False   不一致
+G2-34     correct         True    False   不一致
+G2-35     correct         True    False   不一致
+G2-36     correct         True    False   不一致
+G2-37     partial         False   False   一致
+G2-38     correct         True    False   不一致
+G2-39     incorrect       False   False   一致
+G2-40     correct         True    False   不一致
+G2-41     partial         False   False   一致
+G2-42     correct         True    False   不一致
+G2-43     partial         False   False   一致
+G2-44     correct         True    True    一致
+G2-45     correct         True    True    一致
+G2-46     incorrect       False   False   一致
+G2-47     incorrect       False   False   一致
+G2-48     incorrect       False   False   一致
+G2-49     incorrect       False   False   一致
+G2-50     incorrect       False   False   一致
+G2-51     incorrect       False   False   一致
+G2-52     跳过（不可判分）                        
+G2-53     跳过（不可判分）                        
+G2-54     incorrect       False   False   一致
+G2-55     incorrect       False   False   一致
+G2-56     correct         True    True    一致
+G2-57     correct         True    True    一致
+G2-58     incorrect       False   False   一致
+G2-59     correct         True    True    一致
+G2-60     incorrect       False   False   一致
+G2-61     incorrect       False   False   一致
+G2-62     跳过（不可判分）                        
+G2-63     incorrect       False   False   一致
+G2-64     incorrect       False   False   一致
+G2-65     correct         True    True    一致
+G2-66     跳过（不可判分）                        
+G3-18     correct         True    True    一致
+G3-19     correct         True    True    一致
+G3-20     incorrect       False   False   一致
+G3-21     correct         True    True    一致
+G3-22     incorrect       False   False   一致
+G3-23     incorrect       False   False   一致
+G3-24     incorrect       False   False   一致
+G3-25     correct         True    True    一致
+G3-26     incorrect       False   False   一致
+G3-27     correct         True    True    一致
+G3-28     correct         True    True    一致
+G3-29     partial         False   False   一致
+G3-30     跳过（不可判分）                        
+G3-31     correct         True    False   不一致
+G3-32     partial         False   False   一致
+G3-33     correct         True    False   不一致
+G3-34     correct         True    False   不一致
+G3-35     correct         True    False   不一致
+G3-36     correct         True    False   不一致
+G3-37     incorrect       False   False   一致
+G3-38     correct         True    False   不一致
+G3-39     partial         False   False   一致
+G3-40     correct         True    False   不一致
+G3-41     correct         True    False   不一致
+G3-42     partial         False   False   一致
+G3-43     跳过（不可判分）                        
+G3-44     correct         True    False   不一致
+G3-45     incorrect       False   False   一致
+G3-46     correct         True    True    一致
+G3-47     incorrect       False   False   一致
+G3-48     incorrect       False   False   一致
+G3-49     incorrect       False   False   一致
+G3-50     incorrect       False   False   一致
+G3-51     incorrect       False   False   一致
+G3-52     correct         True    True    一致
+G3-53     跳过（不可判分）                        
+G3-54     跳过（不可判分）                        
+G3-55     correct         True    True    一致
+G3-56     incorrect       False   False   一致
+G3-57     incorrect       False   False   一致
+G3-58     incorrect       False   False   一致
+G3-59     incorrect       False   False   一致
+G3-60     incorrect       False   False   一致
+G3-61     跳过（不可判分）                        
+G3-62     incorrect       False   False   一致
+G3-63     incorrect       False   False   一致
+G3-64     incorrect       False   False   一致
+G3-65     correct         True    True    一致
+G3-66     incorrect       False   False   一致
+G4-18     correct         True    True    一致
+G4-19     correct         True    True    一致
+G4-20     correct         True    True    一致
+G4-21     correct         True    True    一致
+G4-22     incorrect       False   False   一致
+G4-23     correct         True    True    一致
+G4-24     incorrect       False   False   一致
+G4-25     correct         True    True    一致
+G4-26     incorrect       False   False   一致
+G4-27     incorrect       False   False   一致
+G4-28     incorrect       False   False   一致
+G4-29     correct         True    True    一致
+G4-30     跳过（不可判分）                        
+G4-31     correct         True    False   不一致
+G4-32     correct         True    False   不一致
+G4-33     correct         True    False   不一致
+G4-34     correct         True    False   不一致
+G4-35     correct         True    False   不一致
+G4-36     incorrect       False   False   一致
+G4-37     correct         True    False   不一致
+G4-38     incorrect       False   False   一致
+G4-39     incorrect       False   False   一致
+G4-40     partial         False   False   一致
+G4-41     correct         True    False   不一致
+G4-42     partial         False   False   一致
+G4-43     partial         False   False   一致
+G4-44     incorrect       False   False   一致
+G4-45     跳过（不可判分）                        
+G4-46     correct         True    False   不一致
+G4-47     incorrect       False   False   一致
+G4-48     correct         True    True    一致
+G4-49     incorrect       False   False   一致
+G4-50     incorrect       False   False   一致
+G4-51     incorrect       False   False   一致
+G4-52     incorrect       False   False   一致
+G4-53     跳过（不可判分）                        
+G4-54     跳过（不可判分）                        
+G4-55     correct         True    True    一致
+G4-56     correct         True    True    一致
+G4-57     incorrect       False   False   一致
+G4-58     incorrect       False   False   一致
+G4-59     incorrect       False   False   一致
+G4-60     incorrect       False   False   一致
+G4-61     跳过（不可判分）                        
+G4-62     correct         True    True    一致
+G4-63     incorrect       False   False   一致
+G4-64     incorrect       False   False   一致
+G4-65     incorrect       False   False   一致
+G5-17     correct         True    True    一致
+G5-18     correct         True    True    一致
+G5-19     correct         True    True    一致
+G5-20     incorrect       False   False   一致
+G5-21     correct         True    True    一致
+G5-22     correct         True    True    一致
+G5-23     correct         True    True    一致
+G5-24     incorrect       False   False   一致
+G5-25     correct         True    True    一致
+G5-26     correct         True    True    一致
+G5-27     correct         True    True    一致
+G5-28     incorrect       False   False   一致
+G5-29     incorrect       False   False   一致
+G5-30     correct         True    True    一致
+G5-31     correct         True    True    一致
+G5-32     correct         True    True    一致
+G5-33     correct         True    True    一致
+G5-34     跳过（不可判分）                        
+G5-35     correct         True    False   不一致
+G5-36     correct         True    False   不一致
+G5-37     incorrect       False   False   一致
+G5-38     incorrect       False   False   一致
+G5-39     partial         False   False   一致
+G5-40     incorrect       False   False   一致
+G5-41     incorrect       False   False   一致
+G5-42     partial         False   False   一致
+G5-43     incorrect       False   False   一致
+G5-44     incorrect       False   False   一致
+G5-45     partial         False   False   一致
+G5-46     correct         True    True    一致
+G5-47     partial         False   False   一致
+G5-48     跳过（不可判分）                        
+G5-49     correct         True    False   不一致
+G5-50     incorrect       False   False   一致
+G5-51     incorrect       False   False   一致
+G5-52     incorrect       False   False   一致
+G5-53     incorrect       False   False   一致
+G5-54     incorrect       False   False   一致
+G5-55     correct         True    True    一致
+G5-56     incorrect       False   False   一致
+G5-57     incorrect       False   False   一致
+G5-58     incorrect       False   False   一致
+G5-59     跳过（不可判分）                        
+G5-60     incorrect       False   False   一致
+G5-61     incorrect       False   False   一致
+G6-17     correct         True    True    一致
+G6-18     incorrect       False   False   一致
+G6-19     correct         True    True    一致
+G6-20     correct         True    True    一致
+G6-21     correct         True    True    一致
+G6-22     correct         True    True    一致
+G6-23     correct         True    True    一致
+G6-24     correct         True    True    一致
+G6-25     correct         True    True    一致
+G6-26     incorrect       False   False   一致
+G6-27     correct         True    True    一致
+G6-28     correct         True    True    一致
+G6-29     correct         True    True    一致
+G6-30     correct         True    True    一致
+G6-31     跳过（不可判分）                        
+G6-32     跳过（不可判分）                        
+G6-33     partial         False   False   一致
+G6-34     correct         True    False   不一致
+G6-35     correct         True    False   不一致
+G6-36     correct         True    False   不一致
+G6-37     incorrect       False   False   一致
+G6-38     correct         True    False   不一致
+G6-39     partial         False   False   一致
+G6-40     incorrect       False   False   一致
+G6-41     correct         True    False   不一致
+G6-42     incorrect       False   False   一致
+G6-43     incorrect       False   False   一致
+G6-44     incorrect       False   False   一致
+G6-45     partial         False   False   一致
+G6-46     incorrect       False   False   一致
+G6-47     incorrect       False   False   一致
+G6-48     跳过（不可判分）                        
+G6-49     correct         True    False   不一致
+G6-50     incorrect       False   False   一致
+G6-51     incorrect       False   False   一致
+G6-52     incorrect       False   False   一致
+G6-53     incorrect       False   False   一致
+G6-54     跳过（不可判分）                        
+G6-55     incorrect       False   False   一致
+G6-56     incorrect       False   False   一致
+G6-57     incorrect       False   False   一致
+G6-58     incorrect       False   False   一致
+G6-59     incorrect       False   False   一致
+G6-60     incorrect       False   False   一致
+G6-61     跳过（不可判分）                        

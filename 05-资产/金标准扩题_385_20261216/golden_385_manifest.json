@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-16",
+  "source_baseline": "05-资产/金标准与判分复跑_20261215/golden_100.csv",
+  "source_sha256": "0f57ee2fa3ffa99cfc089bdda0220a4b0d98a800d26714723c48b35b4c96e807",
+  "source_md5": "706d422ccf275ded6c06a8df8264b434",
+  "golden_385": {
+    "file": "golden_385.csv",
+    "rows": 385,
+    "columns": 14,
+    "sha256": "e5040bc3ecbcf3e3b2e9abd2e2dca8e597ef0771f0bd719cb94b7b0666cf3109",
+    "md5": "7863ba219ea9b416faf78a966404bf10"
+  },
+  "golden_new_285": {
+    "file": "golden_new_285.csv",
+    "rows": 285,
+    "sha256": "40cd12416a046c11d7af187f717ec06a27fb2c8cc836f8099d8e3f8a7b24c4ba",
+    "md5": "1969aef9b0cabca1894981920a5560fb"
+  },
+  "distributions": {
+    "grade": {
+      "1": 66,
+      "2": 66,
+      "3": 66,
+      "4": 65,
+      "5": 61,
+      "6": 61
+    },
+    "qtype": {
+      "计算题": 135,
+      "应用题": 102,
+      "填空题": 61,
+      "判断题": 46,
+      "图形题": 21,
+      "数值填空": 10,
+      "应用题（两问）": 10
+    },
+    "verdict": {
+      "correct": 154,
+      "incorrect": 166,
+      "partial": 27,
+      "unscoreable": 38
+    },
+    "full_score": {
+      "4": 116,
+      "5": 159,
+      "6": 88,
+      "8": 21,
+      "10": 1
+    },
+    "semester": {
+      "上": 188,
+      "下": 196,
+      "土": 1
+    },
+    "topics": 40,
+    "negatives": 193,
+    "positives": 154,
+    "unscoreable": 38
+  },
+  "original_100_unchanged": true
+}
