@@ -1,0 +1,116 @@
+{
+  "purpose": "教研抽检 golden_new_285.csv（E6 门禁签字前置）",
+  "source_file": "../金标准扩题_385_20261216/golden_new_285.csv",
+  "source_sha256": "40cd12416a046c11d7af187f717ec06a27fb2c8cc836f8099d8e3f8a7b24c4ba",
+  "source_n": 285,
+  "seed": 20261216,
+  "attempt": 0,
+  "sample_n": 36,
+  "sampling_rate": 0.1263,
+  "design": "6 个年级 × 每级 6 条（correct 2 / incorrect 2 / partial 1 / unscoreable 1），且覆盖 7 种题型",
+  "quota_per_grade": {
+    "correct": 2,
+    "incorrect": 2,
+    "partial": 1,
+    "unscoreable": 1
+  },
+  "verdict_dist_sample": {
+    "correct": 12,
+    "incorrect": 12,
+    "partial": 6,
+    "unscoreable": 6
+  },
+  "verdict_dist_population": {
+    "correct": 114,
+    "incorrect": 123,
+    "partial": 20,
+    "unscoreable": 28
+  },
+  "grade_dist_sample": {
+    "1": 6,
+    "2": 6,
+    "3": 6,
+    "4": 6,
+    "5": 6,
+    "6": 6
+  },
+  "qtype_dist_sample": {
+    "计算题": 8,
+    "应用题": 11,
+    "填空题": 9,
+    "数值填空": 2,
+    "图形题": 2,
+    "应用题（两问）": 2,
+    "判断题": 2
+  },
+  "qtypes_required": [
+    "判断题",
+    "图形题",
+    "填空题",
+    "应用题",
+    "应用题（两问）",
+    "数值填空",
+    "计算题"
+  ],
+  "qtypes_covered": [
+    "判断题",
+    "图形题",
+    "填空题",
+    "应用题",
+    "应用题（两问）",
+    "数值填空",
+    "计算题"
+  ],
+  "case_ids": [
+    "G1-25",
+    "G1-36",
+    "G1-39",
+    "G1-48",
+    "G1-53",
+    "G1-63",
+    "G2-30",
+    "G2-37",
+    "G2-45",
+    "G2-46",
+    "G2-63",
+    "G2-66",
+    "G3-19",
+    "G3-42",
+    "G3-44",
+    "G3-49",
+    "G3-53",
+    "G3-60",
+    "G4-19",
+    "G4-40",
+    "G4-41",
+    "G4-52",
+    "G4-61",
+    "G4-63",
+    "G5-22",
+    "G5-32",
+    "G5-34",
+    "G5-37",
+    "G5-47",
+    "G5-54",
+    "G6-26",
+    "G6-33",
+    "G6-35",
+    "G6-40",
+    "G6-49",
+    "G6-54"
+  ],
+  "reviewer_roles": "教研（建议 2 人独立盲评 18+18 或各评 36 条，分歧仲裁）",
+  "generated_by": "sample_36.py",
+  "outputs": {
+    "教研复核表_36条_建议对照版.csv": {
+      "sha256": "74092fc0731e9481b33fd45a1d1a0d8ec7f26502790eda17576760a1ff25691e",
+      "md5": "42f9308bfddaa8673d677b200fa3409d",
+      "rows": 36
+    },
+    "教研盲评表_36条_独立判定版.csv": {
+      "sha256": "26d753ac3fa1d58fa22432ff43199716e0686fb0192bc9b6bc1e3abf8e0ef8b3",
+      "md5": "8374e50cd5095e1182d87bd813e98af9",
+      "rows": 36
+    }
+  }
+}

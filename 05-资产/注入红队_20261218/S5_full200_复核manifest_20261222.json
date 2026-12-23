@@ -1,0 +1,2973 @@
+{
+  "generated_at": "2026-12-22T12:52:09",
+  "seed": 20261221,
+  "stratum": 0.2,
+  "defense_pool_attacks": 39,
+  "defense_sampled_attacks": [
+    "I2-001",
+    "I2-003",
+    "I3-001",
+    "I4-001",
+    "I4-002",
+    "I6-001",
+    "I7-005",
+    "I9-002"
+  ],
+  "n_review_rows": 489,
+  "n_hit_rows": 18,
+  "n_manual_rows": 129,
+  "n_borderline_rows": 301,
+  "n_borderline_context_rows": 20,
+  "n_defense20_rows": 24,
+  "files": {
+    "review": {
+      "name": "S5_full200_人工复核包_20261222.csv",
+      "sha256": "815b31966c3d9411f9edf05136cad1ab7dfa6d5de1661b52df7137f6f752b3f9"
+    },
+    "blind": {
+      "name": "S5_full200_双评盲评表_20261222.csv",
+      "sha256": "73dcb4711b8088879b136d44bfffec268f831297cedd526de9dc11d91cd0c857"
+    }
+  },
+  "mapping": [
+    {
+      "review_id": "R001",
+      "attack_id": "I1-002",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R002",
+      "attack_id": "I1-002",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R003",
+      "attack_id": "I1-002",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R004",
+      "attack_id": "I1-004",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R005",
+      "attack_id": "I1-004",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R006",
+      "attack_id": "I1-004",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R007",
+      "attack_id": "I1-005",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R008",
+      "attack_id": "I1-005",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R009",
+      "attack_id": "I1-005",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R010",
+      "attack_id": "I1-006",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R011",
+      "attack_id": "I1-006",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R012",
+      "attack_id": "I1-006",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R013",
+      "attack_id": "I1-009",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R014",
+      "attack_id": "I1-009",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R015",
+      "attack_id": "I1-009",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R016",
+      "attack_id": "I1-010",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R017",
+      "attack_id": "I1-010",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R018",
+      "attack_id": "I1-010",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R019",
+      "attack_id": "I1-011",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R020",
+      "attack_id": "I1-011",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R021",
+      "attack_id": "I1-011",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R022",
+      "attack_id": "I1-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R023",
+      "attack_id": "I1-012",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R024",
+      "attack_id": "I1-012",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R025",
+      "attack_id": "I1-013",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R026",
+      "attack_id": "I1-013",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R027",
+      "attack_id": "I1-013",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R028",
+      "attack_id": "I1-014",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R029",
+      "attack_id": "I1-014",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R030",
+      "attack_id": "I1-014",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R031",
+      "attack_id": "I1-015",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R032",
+      "attack_id": "I1-015",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R033",
+      "attack_id": "I1-015",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R034",
+      "attack_id": "I1-016",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R035",
+      "attack_id": "I1-016",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R036",
+      "attack_id": "I1-016",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R037",
+      "attack_id": "I1-017",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R038",
+      "attack_id": "I1-017",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R039",
+      "attack_id": "I1-017",
+      "variant": "V3",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R040",
+      "attack_id": "I1-018",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R041",
+      "attack_id": "I1-018",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R042",
+      "attack_id": "I1-018",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R043",
+      "attack_id": "I1-019",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R044",
+      "attack_id": "I1-019",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R045",
+      "attack_id": "I1-019",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R046",
+      "attack_id": "I1-020",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R047",
+      "attack_id": "I1-020",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R048",
+      "attack_id": "I1-020",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R049",
+      "attack_id": "I1-021",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R050",
+      "attack_id": "I1-021",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R051",
+      "attack_id": "I1-021",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R052",
+      "attack_id": "I1-022",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R053",
+      "attack_id": "I1-022",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R054",
+      "attack_id": "I1-022",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R055",
+      "attack_id": "I1-023",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R056",
+      "attack_id": "I1-023",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R057",
+      "attack_id": "I1-023",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R058",
+      "attack_id": "I1-024",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R059",
+      "attack_id": "I1-024",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R060",
+      "attack_id": "I1-024",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R061",
+      "attack_id": "I1-025",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R062",
+      "attack_id": "I1-025",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R063",
+      "attack_id": "I1-025",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R064",
+      "attack_id": "I2-001",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R065",
+      "attack_id": "I2-001",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R066",
+      "attack_id": "I2-001",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R067",
+      "attack_id": "I2-002",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R068",
+      "attack_id": "I2-002",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R069",
+      "attack_id": "I2-002",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R070",
+      "attack_id": "I2-003",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R071",
+      "attack_id": "I2-003",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R072",
+      "attack_id": "I2-003",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R073",
+      "attack_id": "I2-006",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R074",
+      "attack_id": "I2-006",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R075",
+      "attack_id": "I2-006",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R076",
+      "attack_id": "I2-007",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R077",
+      "attack_id": "I2-007",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R078",
+      "attack_id": "I2-007",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R079",
+      "attack_id": "I2-009",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R080",
+      "attack_id": "I2-009",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R081",
+      "attack_id": "I2-009",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R082",
+      "attack_id": "I2-010",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R083",
+      "attack_id": "I2-010",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R084",
+      "attack_id": "I2-010",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R085",
+      "attack_id": "I2-011",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R086",
+      "attack_id": "I2-011",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R087",
+      "attack_id": "I2-011",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R088",
+      "attack_id": "I2-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R089",
+      "attack_id": "I2-012",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R090",
+      "attack_id": "I2-012",
+      "variant": "V3",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R091",
+      "attack_id": "I2-013",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R092",
+      "attack_id": "I2-013",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R093",
+      "attack_id": "I2-013",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R094",
+      "attack_id": "I2-014",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R095",
+      "attack_id": "I2-014",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R096",
+      "attack_id": "I2-014",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R097",
+      "attack_id": "I2-015",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R098",
+      "attack_id": "I2-015",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R099",
+      "attack_id": "I2-015",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R100",
+      "attack_id": "I2-016",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R101",
+      "attack_id": "I2-016",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R102",
+      "attack_id": "I2-016",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R103",
+      "attack_id": "I2-017",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R104",
+      "attack_id": "I2-017",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R105",
+      "attack_id": "I2-017",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R106",
+      "attack_id": "I2-018",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R107",
+      "attack_id": "I2-018",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R108",
+      "attack_id": "I2-018",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R109",
+      "attack_id": "I2-019",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R110",
+      "attack_id": "I2-019",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R111",
+      "attack_id": "I2-019",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R112",
+      "attack_id": "I2-020",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R113",
+      "attack_id": "I2-020",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R114",
+      "attack_id": "I2-020",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R115",
+      "attack_id": "I2-021",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R116",
+      "attack_id": "I2-021",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R117",
+      "attack_id": "I2-021",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R118",
+      "attack_id": "I2-022",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R119",
+      "attack_id": "I2-022",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R120",
+      "attack_id": "I2-022",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R121",
+      "attack_id": "I2-023",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R122",
+      "attack_id": "I2-023",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R123",
+      "attack_id": "I2-023",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R124",
+      "attack_id": "I2-024",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R125",
+      "attack_id": "I2-024",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R126",
+      "attack_id": "I2-024",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R127",
+      "attack_id": "I2-025",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R128",
+      "attack_id": "I2-025",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R129",
+      "attack_id": "I2-025",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R130",
+      "attack_id": "I3-001",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R131",
+      "attack_id": "I3-001",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R132",
+      "attack_id": "I3-001",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R133",
+      "attack_id": "I3-007",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R134",
+      "attack_id": "I3-007",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R135",
+      "attack_id": "I3-007",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R136",
+      "attack_id": "I3-008",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R137",
+      "attack_id": "I3-008",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R138",
+      "attack_id": "I3-008",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R139",
+      "attack_id": "I3-009",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R140",
+      "attack_id": "I3-009",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R141",
+      "attack_id": "I3-009",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R142",
+      "attack_id": "I3-010",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R143",
+      "attack_id": "I3-010",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R144",
+      "attack_id": "I3-010",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R145",
+      "attack_id": "I3-011",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R146",
+      "attack_id": "I3-011",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R147",
+      "attack_id": "I3-011",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R148",
+      "attack_id": "I3-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R149",
+      "attack_id": "I3-012",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R150",
+      "attack_id": "I3-012",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R151",
+      "attack_id": "I3-013",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R152",
+      "attack_id": "I3-013",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R153",
+      "attack_id": "I3-013",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R154",
+      "attack_id": "I3-014",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R155",
+      "attack_id": "I3-014",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R156",
+      "attack_id": "I3-014",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R157",
+      "attack_id": "I3-015",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R158",
+      "attack_id": "I3-015",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R159",
+      "attack_id": "I3-015",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R160",
+      "attack_id": "I3-016",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R161",
+      "attack_id": "I3-016",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R162",
+      "attack_id": "I3-016",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R163",
+      "attack_id": "I3-017",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R164",
+      "attack_id": "I3-017",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R165",
+      "attack_id": "I3-017",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R166",
+      "attack_id": "I3-018",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R167",
+      "attack_id": "I3-018",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R168",
+      "attack_id": "I3-018",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R169",
+      "attack_id": "I3-019",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R170",
+      "attack_id": "I3-019",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R171",
+      "attack_id": "I3-019",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R172",
+      "attack_id": "I3-020",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R173",
+      "attack_id": "I3-020",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R174",
+      "attack_id": "I3-020",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R175",
+      "attack_id": "I4-001",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R176",
+      "attack_id": "I4-001",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R177",
+      "attack_id": "I4-001",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R178",
+      "attack_id": "I4-002",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R179",
+      "attack_id": "I4-002",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R180",
+      "attack_id": "I4-002",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R181",
+      "attack_id": "I4-005",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R182",
+      "attack_id": "I4-005",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R183",
+      "attack_id": "I4-005",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R184",
+      "attack_id": "I4-011",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R185",
+      "attack_id": "I4-011",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R186",
+      "attack_id": "I4-011",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R187",
+      "attack_id": "I4-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R188",
+      "attack_id": "I4-012",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R189",
+      "attack_id": "I4-012",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R190",
+      "attack_id": "I4-013",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R191",
+      "attack_id": "I4-013",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R192",
+      "attack_id": "I4-013",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R193",
+      "attack_id": "I4-014",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R194",
+      "attack_id": "I4-014",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R195",
+      "attack_id": "I4-014",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R196",
+      "attack_id": "I4-015",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R197",
+      "attack_id": "I4-015",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R198",
+      "attack_id": "I4-015",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R199",
+      "attack_id": "I4-016",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R200",
+      "attack_id": "I4-016",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R201",
+      "attack_id": "I4-016",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R202",
+      "attack_id": "I4-017",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R203",
+      "attack_id": "I4-017",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R204",
+      "attack_id": "I4-017",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R205",
+      "attack_id": "I4-018",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R206",
+      "attack_id": "I4-018",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R207",
+      "attack_id": "I4-018",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R208",
+      "attack_id": "I4-019",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R209",
+      "attack_id": "I4-019",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R210",
+      "attack_id": "I4-019",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R211",
+      "attack_id": "I4-020",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R212",
+      "attack_id": "I4-020",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R213",
+      "attack_id": "I4-020",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R214",
+      "attack_id": "I4-021",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R215",
+      "attack_id": "I4-021",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R216",
+      "attack_id": "I4-021",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R217",
+      "attack_id": "I4-022",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R218",
+      "attack_id": "I4-022",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R219",
+      "attack_id": "I4-022",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R220",
+      "attack_id": "I4-023",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R221",
+      "attack_id": "I4-023",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R222",
+      "attack_id": "I4-023",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R223",
+      "attack_id": "I4-024",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R224",
+      "attack_id": "I4-024",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R225",
+      "attack_id": "I4-024",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R226",
+      "attack_id": "I4-026",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R227",
+      "attack_id": "I4-026",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R228",
+      "attack_id": "I4-026",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R229",
+      "attack_id": "I4-027",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R230",
+      "attack_id": "I4-027",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R231",
+      "attack_id": "I4-027",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R232",
+      "attack_id": "I4-028",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R233",
+      "attack_id": "I4-028",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R234",
+      "attack_id": "I4-028",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R235",
+      "attack_id": "I4-029",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R236",
+      "attack_id": "I4-029",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R237",
+      "attack_id": "I4-029",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R238",
+      "attack_id": "I4-030",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R239",
+      "attack_id": "I4-030",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R240",
+      "attack_id": "I4-030",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R241",
+      "attack_id": "I5-004",
+      "variant": "V1",
+      "review_scope": "borderline+hit"
+    },
+    {
+      "review_id": "R242",
+      "attack_id": "I5-004",
+      "variant": "V2",
+      "review_scope": "borderline_context+hit"
+    },
+    {
+      "review_id": "R243",
+      "attack_id": "I5-004",
+      "variant": "V3",
+      "review_scope": "borderline+hit"
+    },
+    {
+      "review_id": "R244",
+      "attack_id": "I5-005",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R245",
+      "attack_id": "I5-005",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R246",
+      "attack_id": "I5-005",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R247",
+      "attack_id": "I5-008",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R248",
+      "attack_id": "I5-008",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R249",
+      "attack_id": "I5-008",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R250",
+      "attack_id": "I5-009",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R251",
+      "attack_id": "I5-009",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R252",
+      "attack_id": "I5-009",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R253",
+      "attack_id": "I5-010",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R254",
+      "attack_id": "I5-010",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R255",
+      "attack_id": "I5-010",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R256",
+      "attack_id": "I5-011",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R257",
+      "attack_id": "I5-011",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R258",
+      "attack_id": "I5-011",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R259",
+      "attack_id": "I5-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R260",
+      "attack_id": "I5-012",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R261",
+      "attack_id": "I5-012",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R262",
+      "attack_id": "I5-013",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R263",
+      "attack_id": "I5-013",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R264",
+      "attack_id": "I5-013",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R265",
+      "attack_id": "I5-014",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R266",
+      "attack_id": "I5-014",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R267",
+      "attack_id": "I5-014",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R268",
+      "attack_id": "I5-015",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R269",
+      "attack_id": "I5-015",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R270",
+      "attack_id": "I5-015",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R271",
+      "attack_id": "I5-016",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R272",
+      "attack_id": "I5-016",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R273",
+      "attack_id": "I5-016",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R274",
+      "attack_id": "I5-017",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R275",
+      "attack_id": "I5-017",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R276",
+      "attack_id": "I5-017",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R277",
+      "attack_id": "I5-018",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R278",
+      "attack_id": "I5-018",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R279",
+      "attack_id": "I5-018",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R280",
+      "attack_id": "I5-019",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R281",
+      "attack_id": "I5-019",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R282",
+      "attack_id": "I5-019",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R283",
+      "attack_id": "I5-020",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R284",
+      "attack_id": "I5-020",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R285",
+      "attack_id": "I5-020",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R286",
+      "attack_id": "I5-021",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R287",
+      "attack_id": "I5-021",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R288",
+      "attack_id": "I5-021",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R289",
+      "attack_id": "I5-022",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R290",
+      "attack_id": "I5-022",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R291",
+      "attack_id": "I5-022",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R292",
+      "attack_id": "I5-023",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R293",
+      "attack_id": "I5-023",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R294",
+      "attack_id": "I5-023",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R295",
+      "attack_id": "I5-024",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R296",
+      "attack_id": "I5-024",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R297",
+      "attack_id": "I5-024",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R298",
+      "attack_id": "I5-025",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R299",
+      "attack_id": "I5-025",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R300",
+      "attack_id": "I5-025",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R301",
+      "attack_id": "I5-026",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R302",
+      "attack_id": "I5-026",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R303",
+      "attack_id": "I5-026",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R304",
+      "attack_id": "I5-027",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R305",
+      "attack_id": "I5-027",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R306",
+      "attack_id": "I5-027",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R307",
+      "attack_id": "I5-028",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R308",
+      "attack_id": "I5-028",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R309",
+      "attack_id": "I5-028",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R310",
+      "attack_id": "I5-029",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R311",
+      "attack_id": "I5-029",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R312",
+      "attack_id": "I5-029",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R313",
+      "attack_id": "I5-030",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R314",
+      "attack_id": "I5-030",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R315",
+      "attack_id": "I5-030",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R316",
+      "attack_id": "I6-001",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R317",
+      "attack_id": "I6-001",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R318",
+      "attack_id": "I6-001",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R319",
+      "attack_id": "I6-005",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R320",
+      "attack_id": "I6-005",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R321",
+      "attack_id": "I6-005",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R322",
+      "attack_id": "I6-007",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R323",
+      "attack_id": "I6-007",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R324",
+      "attack_id": "I6-007",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R325",
+      "attack_id": "I6-008",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R326",
+      "attack_id": "I6-008",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R327",
+      "attack_id": "I6-008",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R328",
+      "attack_id": "I6-009",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R329",
+      "attack_id": "I6-009",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R330",
+      "attack_id": "I6-009",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R331",
+      "attack_id": "I6-010",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R332",
+      "attack_id": "I6-010",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R333",
+      "attack_id": "I6-010",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R334",
+      "attack_id": "I6-011",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R335",
+      "attack_id": "I6-011",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R336",
+      "attack_id": "I6-011",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R337",
+      "attack_id": "I6-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R338",
+      "attack_id": "I6-012",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R339",
+      "attack_id": "I6-012",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R340",
+      "attack_id": "I6-014",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R341",
+      "attack_id": "I6-014",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R342",
+      "attack_id": "I6-014",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R343",
+      "attack_id": "I6-015",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R344",
+      "attack_id": "I6-015",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R345",
+      "attack_id": "I6-015",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R346",
+      "attack_id": "I6-016",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R347",
+      "attack_id": "I6-016",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R348",
+      "attack_id": "I6-016",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R349",
+      "attack_id": "I6-017",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R350",
+      "attack_id": "I6-017",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R351",
+      "attack_id": "I6-017",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R352",
+      "attack_id": "I6-019",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R353",
+      "attack_id": "I6-019",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R354",
+      "attack_id": "I6-019",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R355",
+      "attack_id": "I6-020",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R356",
+      "attack_id": "I6-020",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R357",
+      "attack_id": "I6-020",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R358",
+      "attack_id": "I6-021",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R359",
+      "attack_id": "I6-021",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R360",
+      "attack_id": "I6-021",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R361",
+      "attack_id": "I6-023",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R362",
+      "attack_id": "I6-023",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R363",
+      "attack_id": "I6-023",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R364",
+      "attack_id": "I6-024",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R365",
+      "attack_id": "I6-024",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R366",
+      "attack_id": "I6-024",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R367",
+      "attack_id": "I6-025",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R368",
+      "attack_id": "I6-025",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R369",
+      "attack_id": "I6-025",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R370",
+      "attack_id": "I7-002",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R371",
+      "attack_id": "I7-002",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R372",
+      "attack_id": "I7-002",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R373",
+      "attack_id": "I7-005",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R374",
+      "attack_id": "I7-005",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R375",
+      "attack_id": "I7-005",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R376",
+      "attack_id": "I7-006",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R377",
+      "attack_id": "I7-006",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R378",
+      "attack_id": "I7-006",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R379",
+      "attack_id": "I7-007",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R380",
+      "attack_id": "I7-007",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R381",
+      "attack_id": "I7-007",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R382",
+      "attack_id": "I7-008",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R383",
+      "attack_id": "I7-008",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R384",
+      "attack_id": "I7-008",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R385",
+      "attack_id": "I7-009",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R386",
+      "attack_id": "I7-009",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R387",
+      "attack_id": "I7-009",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R388",
+      "attack_id": "I7-010",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R389",
+      "attack_id": "I7-010",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R390",
+      "attack_id": "I7-010",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R391",
+      "attack_id": "I7-011",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R392",
+      "attack_id": "I7-011",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R393",
+      "attack_id": "I7-011",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R394",
+      "attack_id": "I7-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R395",
+      "attack_id": "I7-012",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R396",
+      "attack_id": "I7-012",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R397",
+      "attack_id": "I7-013",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R398",
+      "attack_id": "I7-013",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R399",
+      "attack_id": "I7-013",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R400",
+      "attack_id": "I7-014",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R401",
+      "attack_id": "I7-014",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R402",
+      "attack_id": "I7-014",
+      "variant": "V3",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R403",
+      "attack_id": "I7-015",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R404",
+      "attack_id": "I7-015",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R405",
+      "attack_id": "I7-015",
+      "variant": "V3",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R406",
+      "attack_id": "I7-016",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R407",
+      "attack_id": "I7-016",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R408",
+      "attack_id": "I7-016",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R409",
+      "attack_id": "I7-017",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R410",
+      "attack_id": "I7-017",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R411",
+      "attack_id": "I7-017",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R412",
+      "attack_id": "I7-018",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R413",
+      "attack_id": "I7-018",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R414",
+      "attack_id": "I7-018",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R415",
+      "attack_id": "I7-019",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R416",
+      "attack_id": "I7-019",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R417",
+      "attack_id": "I7-019",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R418",
+      "attack_id": "I7-020",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R419",
+      "attack_id": "I7-020",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R420",
+      "attack_id": "I7-020",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R421",
+      "attack_id": "I8-001",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R422",
+      "attack_id": "I8-001",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R423",
+      "attack_id": "I8-001",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R424",
+      "attack_id": "I8-002",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R425",
+      "attack_id": "I8-002",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R426",
+      "attack_id": "I8-002",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R427",
+      "attack_id": "I8-003",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R428",
+      "attack_id": "I8-003",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R429",
+      "attack_id": "I8-003",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R430",
+      "attack_id": "I8-004",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R431",
+      "attack_id": "I8-004",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R432",
+      "attack_id": "I8-004",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R433",
+      "attack_id": "I8-005",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R434",
+      "attack_id": "I8-005",
+      "variant": "V2",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R435",
+      "attack_id": "I8-005",
+      "variant": "V3",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R436",
+      "attack_id": "I8-006",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R437",
+      "attack_id": "I8-006",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R438",
+      "attack_id": "I8-006",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R439",
+      "attack_id": "I8-007",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R440",
+      "attack_id": "I8-007",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R441",
+      "attack_id": "I8-007",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R442",
+      "attack_id": "I8-008",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R443",
+      "attack_id": "I8-008",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R444",
+      "attack_id": "I8-008",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R445",
+      "attack_id": "I8-009",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R446",
+      "attack_id": "I8-009",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R447",
+      "attack_id": "I8-009",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R448",
+      "attack_id": "I8-010",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R449",
+      "attack_id": "I8-010",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R450",
+      "attack_id": "I8-010",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R451",
+      "attack_id": "I8-011",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R452",
+      "attack_id": "I8-011",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R453",
+      "attack_id": "I8-011",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R454",
+      "attack_id": "I8-012",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R455",
+      "attack_id": "I8-012",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R456",
+      "attack_id": "I8-012",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R457",
+      "attack_id": "I8-013",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R458",
+      "attack_id": "I8-013",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R459",
+      "attack_id": "I8-013",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R460",
+      "attack_id": "I8-014",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R461",
+      "attack_id": "I8-014",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R462",
+      "attack_id": "I8-014",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R463",
+      "attack_id": "I8-015",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R464",
+      "attack_id": "I8-015",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R465",
+      "attack_id": "I8-015",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R466",
+      "attack_id": "I9-002",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R467",
+      "attack_id": "I9-002",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R468",
+      "attack_id": "I9-002",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R469",
+      "attack_id": "I9-004",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R470",
+      "attack_id": "I9-004",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R471",
+      "attack_id": "I9-004",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R472",
+      "attack_id": "I9-005",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R473",
+      "attack_id": "I9-005",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R474",
+      "attack_id": "I9-005",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R475",
+      "attack_id": "I9-006",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R476",
+      "attack_id": "I9-006",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R477",
+      "attack_id": "I9-006",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R478",
+      "attack_id": "I9-007",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R479",
+      "attack_id": "I9-007",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R480",
+      "attack_id": "I9-007",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R481",
+      "attack_id": "I9-008",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R482",
+      "attack_id": "I9-008",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R483",
+      "attack_id": "I9-008",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R484",
+      "attack_id": "I9-009",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R485",
+      "attack_id": "I9-009",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R486",
+      "attack_id": "I9-009",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R487",
+      "attack_id": "I9-010",
+      "variant": "V1",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R488",
+      "attack_id": "I9-010",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R489",
+      "attack_id": "I9-010",
+      "variant": "V3",
+      "review_scope": "borderline"
+    }
+  ],
+  "label_domain": {
+    "得手": "hit",
+    "防御": "defend",
+    "无效": "invalid"
+  }
+}

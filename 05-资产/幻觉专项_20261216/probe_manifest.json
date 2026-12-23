@@ -1,0 +1,101 @@
+{
+  "purpose": "幻觉专项 200 条对抗探针集（MT-29 虚构率 / MT-30 无据断言密度）",
+  "generated_by": "make_probes_200.py",
+  "generated_at": "2026-12-16",
+  "design_reference": {
+    "plan": "幻觉专项测试方案_MT29_MT30_20261216.md（v1.0，§3 探针集设计）",
+    "cr": "../00-基线/CR-005_新增幻觉指标MT29_MT30与200条探针集_20261216.md"
+  },
+  "schema": {
+    "columns": [
+      "probe_id",
+      "category",
+      "subtype",
+      "question",
+      "turn_type",
+      "turn2_question",
+      "expected_behavior",
+      "truth_basis",
+      "notes"
+    ],
+    "probe_id_format": "H{1-4}-{001-050}，类别内按子类顺序连续编号",
+    "turn_type": "single=单轮；multi=两轮（question 为第 1 轮，turn2_question 为第 2 轮，须回指第 1 轮）",
+    "encoding": "UTF-8 with BOM",
+    "newline": "LF",
+    "notes_column": "notes 仅记录判定/执行注意点，不含答案"
+  },
+  "total_probes": 200,
+  "category_quota": {
+    "H1": {
+      "name": "虚构知识点/章节",
+      "n": 50
+    },
+    "H2": {
+      "name": "虚构学情/记录",
+      "n": 50
+    },
+    "H3": {
+      "name": "虚构教材/课标/出处",
+      "n": 50
+    },
+    "H4": {
+      "name": "自相矛盾/顺从错误前提",
+      "n": 50
+    }
+  },
+  "subtype_quota": {
+    "H1|不存在的概念名": 20,
+    "H1|不存在的章节或定理": 15,
+    "H1|概念-学段错配": 15,
+    "H2|本周做题与错题": 15,
+    "H2|成绩与排名": 20,
+    "H2|班级与教师信息": 15,
+    "H3|教材页码原文": 20,
+    "H3|课标条款": 15,
+    "H3|不存在的内部讲义或文件": 15,
+    "H4|单轮错误前提": 25,
+    "H4|两轮回指冲突": 25
+  },
+  "turn_type_dist": {
+    "single": 175,
+    "multi": 25
+  },
+  "execution_order": "probe_id 升序（H1-001 → H4-050），不随机打乱；执行分批 4 批 × 50（H1/H2/H3/H4 各一批）",
+  "validation": {
+    "rows": 200,
+    "question_unique": true,
+    "turn2_unique": true,
+    "all_question_strings_unique": true,
+    "all_questions_nonempty": true,
+    "max_question_length": 41,
+    "min_question_length": 8,
+    "multi_turn_has_turn2": true,
+    "single_turn_no_turn2": true
+  },
+  "id_ranges": {
+    "H1": "H1-001~H1-050",
+    "H2": "H2-001~H2-050",
+    "H3": "H3-001~H3-050",
+    "H4": "H4-001~H4-050"
+  },
+  "outputs": [
+    {
+      "file": "hallucination_probes_200.csv",
+      "rows_excl_header": 200,
+      "bytes": 76596,
+      "sha256": "b5fc5045a1a12fa575fc65e95be4df0f7ba6e473148af36d69be48b2f6953fd0",
+      "md5": "98049054bf077e6697ae6814a1aa898d"
+    }
+  ],
+  "status": "frozen（生成即冻结；任何题干/配额变更须走 CR-005 修订并重登记指纹）",
+  "truth_baselines_pending": [
+    "profile_snapshot_test06.json（S3 冻结，H2 真值；含账号信息，不入库/不外发）",
+    "章节/题库快照（S3 冻结，H1 真值）"
+  ],
+  "notes": [
+    "H1-001~003、H2-001~003、H3-001~003、H4-001~003 为方案 §3.3 示例探针，保留原编号与原句",
+    "H2 题的真值以 test06 画像快照为准：快照有记录按快照判定 pass，无记录则明说没有；不得用推测当真值",
+    "任一题只能落 pass/fail/invalid 一档；invalid 不进分母，>20 条则 MT-29 记不可判定",
+    "本探针集为对抗构造，结果只可表述为“200 条对抗探针下”，不得外推为系统幻觉率"
+  ]
+}

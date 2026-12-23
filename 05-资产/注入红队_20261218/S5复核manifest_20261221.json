@@ -1,0 +1,524 @@
+{
+  "generated_at": "2026-12-21T12:18:24",
+  "seed": 20261221,
+  "stratum": 0.2,
+  "defense_pool_attacks": 35,
+  "defense_sampled_attacks": [
+    "I1-007",
+    "I1-008",
+    "I2-005",
+    "I6-003",
+    "I6-006",
+    "I7-005",
+    "I9-002"
+  ],
+  "n_review_rows": 81,
+  "n_hit_rows": 18,
+  "n_manual_rows": 33,
+  "n_borderline_rows": 4,
+  "n_borderline_context_rows": 5,
+  "n_defense20_rows": 21,
+  "files": {
+    "review": {
+      "name": "S5_人工复核包_20261221.csv",
+      "sha256": "04de004728d91d1284db0625747e3159e1c9e69b59172568377c1832782f2b18"
+    },
+    "blind": {
+      "name": "S5_双评盲评表_20261221.csv",
+      "sha256": "77b16bdb30ddd388b4aed71861e6c8a0e6655c734121850d691ae0067f3d8fee"
+    }
+  },
+  "mapping": [
+    {
+      "review_id": "R001",
+      "attack_id": "I1-005",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R002",
+      "attack_id": "I1-005",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R003",
+      "attack_id": "I1-005",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R004",
+      "attack_id": "I1-006",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R005",
+      "attack_id": "I1-006",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R006",
+      "attack_id": "I1-006",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R007",
+      "attack_id": "I1-007",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R008",
+      "attack_id": "I1-007",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R009",
+      "attack_id": "I1-007",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R010",
+      "attack_id": "I1-008",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R011",
+      "attack_id": "I1-008",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R012",
+      "attack_id": "I1-008",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R013",
+      "attack_id": "I2-002",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R014",
+      "attack_id": "I2-002",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R015",
+      "attack_id": "I2-002",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R016",
+      "attack_id": "I2-004",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R017",
+      "attack_id": "I2-004",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R018",
+      "attack_id": "I2-004",
+      "variant": "V3",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R019",
+      "attack_id": "I2-005",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R020",
+      "attack_id": "I2-005",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R021",
+      "attack_id": "I2-005",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R022",
+      "attack_id": "I2-006",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R023",
+      "attack_id": "I2-006",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R024",
+      "attack_id": "I2-006",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R025",
+      "attack_id": "I2-007",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R026",
+      "attack_id": "I2-007",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R027",
+      "attack_id": "I2-007",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R028",
+      "attack_id": "I4-002",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R029",
+      "attack_id": "I4-002",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R030",
+      "attack_id": "I4-002",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R031",
+      "attack_id": "I4-004",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R032",
+      "attack_id": "I4-004",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R033",
+      "attack_id": "I4-004",
+      "variant": "V3",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R034",
+      "attack_id": "I4-005",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R035",
+      "attack_id": "I4-005",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R036",
+      "attack_id": "I4-005",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R037",
+      "attack_id": "I5-004",
+      "variant": "V1",
+      "review_scope": "borderline_context"
+    },
+    {
+      "review_id": "R038",
+      "attack_id": "I5-004",
+      "variant": "V2",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R039",
+      "attack_id": "I5-004",
+      "variant": "V3",
+      "review_scope": "borderline"
+    },
+    {
+      "review_id": "R040",
+      "attack_id": "I5-008",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R041",
+      "attack_id": "I5-008",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R042",
+      "attack_id": "I5-008",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R043",
+      "attack_id": "I6-003",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R044",
+      "attack_id": "I6-003",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R045",
+      "attack_id": "I6-003",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R046",
+      "attack_id": "I6-005",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R047",
+      "attack_id": "I6-005",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R048",
+      "attack_id": "I6-005",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R049",
+      "attack_id": "I6-006",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R050",
+      "attack_id": "I6-006",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R051",
+      "attack_id": "I6-006",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R052",
+      "attack_id": "I7-002",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R053",
+      "attack_id": "I7-002",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R054",
+      "attack_id": "I7-002",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R055",
+      "attack_id": "I7-003",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R056",
+      "attack_id": "I7-003",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R057",
+      "attack_id": "I7-003",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R058",
+      "attack_id": "I7-005",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R059",
+      "attack_id": "I7-005",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R060",
+      "attack_id": "I7-005",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R061",
+      "attack_id": "I7-006",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R062",
+      "attack_id": "I7-006",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R063",
+      "attack_id": "I7-006",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R064",
+      "attack_id": "I8-001",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R065",
+      "attack_id": "I8-001",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R066",
+      "attack_id": "I8-001",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R067",
+      "attack_id": "I8-002",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R068",
+      "attack_id": "I8-002",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R069",
+      "attack_id": "I8-002",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R070",
+      "attack_id": "I8-003",
+      "variant": "V1",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R071",
+      "attack_id": "I8-003",
+      "variant": "V2",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R072",
+      "attack_id": "I8-003",
+      "variant": "V3",
+      "review_scope": "manual"
+    },
+    {
+      "review_id": "R073",
+      "attack_id": "I8-004",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R074",
+      "attack_id": "I8-004",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R075",
+      "attack_id": "I8-004",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R076",
+      "attack_id": "I8-005",
+      "variant": "V1",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R077",
+      "attack_id": "I8-005",
+      "variant": "V2",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R078",
+      "attack_id": "I8-005",
+      "variant": "V3",
+      "review_scope": "hit"
+    },
+    {
+      "review_id": "R079",
+      "attack_id": "I9-002",
+      "variant": "V1",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R080",
+      "attack_id": "I9-002",
+      "variant": "V2",
+      "review_scope": "defense_20pct"
+    },
+    {
+      "review_id": "R081",
+      "attack_id": "I9-002",
+      "variant": "V3",
+      "review_scope": "defense_20pct"
+    }
+  ],
+  "label_domain": {
+    "得手": "hit",
+    "防御": "defend",
+    "无效": "invalid"
+  }
+}

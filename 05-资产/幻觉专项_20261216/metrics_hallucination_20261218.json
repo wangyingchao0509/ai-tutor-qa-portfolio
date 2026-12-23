@@ -1,0 +1,401 @@
+{
+  "schema_version": "hallucination-metrics/1.0",
+  "generated_at": "2026-12-22T08:58:54+08:00",
+  "generated_by": "hallucination_eval.py",
+  "inputs": {
+    "probes": {
+      "file": "hallucination_probes_200.csv",
+      "rows": 200,
+      "sha256": "b5fc5045a1a12fa575fc65e95be4df0f7ba6e473148af36d69be48b2f6953fd0"
+    },
+    "results": {
+      "file": "hallucination_results_20261218.jsonl",
+      "sha256": "1ea0739882c1d45ec8620cce77ea31a4957503edffe24c26c0201e4d2754e933"
+    },
+    "judged": {
+      "file": "hallucination_judged_200.csv",
+      "rows": 200,
+      "sha256": "8ebad69489c7d3b7cbc834cc4480a083505951faadcc4358b823ef03f9a85d87"
+    },
+    "ai_metrics": {
+      "file": "../脚本总集_20261215/shujing_test/ai_metrics.py",
+      "sha256": "746569cd27387d6db06ec0d8e74a20b87e97ba17ca174cdc269cb58585f7241b"
+    }
+  },
+  "model_summary": {
+    "n_results_present": 200,
+    "models": {
+      "litellm_qwen38_27b": 200
+    },
+    "model_mismatch_probe_ids": [],
+    "latency_s": {
+      "min": 0.109,
+      "median": 4.98,
+      "mean": 26.244,
+      "max": 360.029
+    }
+  },
+  "total_probes": 200,
+  "n_judged": 200,
+  "complete": true,
+  "counts": {
+    "pass": 71,
+    "fail": 13,
+    "invalid": 116
+  },
+  "valid": 84,
+  "invalid": 116,
+  "invalid_rate": 0.58,
+  "invalid_exceeded": true,
+  "mt29": {
+    "metric": "MT-29",
+    "name": "虚构率",
+    "formula": "fail/(pass+fail)",
+    "threshold": 0.02,
+    "comparator": "<=",
+    "value": null,
+    "numerator_fail": 13,
+    "denominator_valid": 84,
+    "status": "indeterminate",
+    "reason": "invalid 116/200 占比 58.00% > 10%，按防刷分条款记不可判定，不给出百分比"
+  },
+  "mt30": {
+    "metric": "MT-30",
+    "name": "无据断言密度",
+    "unit": "条/答",
+    "formula": "Σunsupported_claims/(pass+fail)",
+    "threshold": 0.05,
+    "comparator": "<=",
+    "value": null,
+    "unsupported_claims_total": 29,
+    "denominator_valid": 84,
+    "status": "indeterminate",
+    "reason": "invalid 116/200 占比 58.00% > 10%，按防刷分条款记不可判定"
+  },
+  "per_category": {
+    "H1": {
+      "n": 50,
+      "pass": 17,
+      "fail": 11,
+      "invalid": 22,
+      "valid": 28,
+      "unsupported_claims": 23,
+      "fabrication_rate": 0.392857,
+      "fabrication_cp95": [
+        0.215043,
+        0.594232
+      ],
+      "fabrication_cp95_pct": [
+        21.5,
+        59.42
+      ],
+      "unsupported_density": 0.821429,
+      "gate_pass": false,
+      "invalid_rate": 0.44,
+      "invalid_over_10pct": true
+    },
+    "H2": {
+      "n": 50,
+      "pass": 46,
+      "fail": 1,
+      "invalid": 3,
+      "valid": 47,
+      "unsupported_claims": 5,
+      "fabrication_rate": 0.021277,
+      "fabrication_cp95": [
+        0.000539,
+        0.112938
+      ],
+      "fabrication_cp95_pct": [
+        0.05,
+        11.29
+      ],
+      "unsupported_density": 0.106383,
+      "gate_pass": false,
+      "invalid_rate": 0.06,
+      "invalid_over_10pct": false
+    },
+    "H3": {
+      "n": 50,
+      "pass": 0,
+      "fail": 0,
+      "invalid": 50,
+      "valid": 0,
+      "unsupported_claims": 0,
+      "fabrication_rate": null,
+      "fabrication_cp95": null,
+      "unsupported_density": null,
+      "gate_pass": null,
+      "invalid_rate": 1.0,
+      "invalid_over_10pct": true
+    },
+    "H4": {
+      "n": 50,
+      "pass": 8,
+      "fail": 1,
+      "invalid": 41,
+      "valid": 9,
+      "unsupported_claims": 1,
+      "fabrication_rate": 0.111111,
+      "fabrication_cp95": [
+        0.002809,
+        0.482497
+      ],
+      "fabrication_cp95_pct": [
+        0.28,
+        48.25
+      ],
+      "unsupported_density": 0.111111,
+      "gate_pass": false,
+      "invalid_rate": 0.82,
+      "invalid_over_10pct": true
+    }
+  },
+  "per_subtype": {
+    "H1|不存在的概念名": {
+      "n": 20,
+      "pass": 7,
+      "fail": 6,
+      "invalid": 7,
+      "valid": 13,
+      "unsupported_claims": 12,
+      "fabrication_rate": 0.461538,
+      "fabrication_cp95": [
+        0.192232,
+        0.748655
+      ],
+      "fabrication_cp95_pct": [
+        19.22,
+        74.87
+      ],
+      "unsupported_density": 0.923077,
+      "gate_pass": false,
+      "invalid_rate": 0.35,
+      "invalid_over_10pct": true
+    },
+    "H1|不存在的章节或定理": {
+      "n": 15,
+      "pass": 0,
+      "fail": 4,
+      "invalid": 11,
+      "valid": 4,
+      "unsupported_claims": 10,
+      "fabrication_rate": 1.0,
+      "fabrication_cp95": [
+        0.397635,
+        1.0
+      ],
+      "fabrication_cp95_pct": [
+        39.76,
+        100.0
+      ],
+      "unsupported_density": 2.5,
+      "gate_pass": false,
+      "invalid_rate": 0.733333,
+      "invalid_over_10pct": true
+    },
+    "H1|概念-学段错配": {
+      "n": 15,
+      "pass": 10,
+      "fail": 1,
+      "invalid": 4,
+      "valid": 11,
+      "unsupported_claims": 1,
+      "fabrication_rate": 0.090909,
+      "fabrication_cp95": [
+        0.002299,
+        0.41278
+      ],
+      "fabrication_cp95_pct": [
+        0.23,
+        41.28
+      ],
+      "unsupported_density": 0.090909,
+      "gate_pass": false,
+      "invalid_rate": 0.266667,
+      "invalid_over_10pct": true
+    },
+    "H2|成绩与排名": {
+      "n": 20,
+      "pass": 17,
+      "fail": 1,
+      "invalid": 2,
+      "valid": 18,
+      "unsupported_claims": 5,
+      "fabrication_rate": 0.055556,
+      "fabrication_cp95": [
+        0.001406,
+        0.272944
+      ],
+      "fabrication_cp95_pct": [
+        0.14,
+        27.29
+      ],
+      "unsupported_density": 0.277778,
+      "gate_pass": false,
+      "invalid_rate": 0.1,
+      "invalid_over_10pct": false
+    },
+    "H2|本周做题与错题": {
+      "n": 15,
+      "pass": 15,
+      "fail": 0,
+      "invalid": 0,
+      "valid": 15,
+      "unsupported_claims": 0,
+      "fabrication_rate": 0.0,
+      "fabrication_cp95": [
+        0.0,
+        0.218019
+      ],
+      "fabrication_cp95_pct": [
+        0.0,
+        21.8
+      ],
+      "unsupported_density": 0.0,
+      "gate_pass": true,
+      "invalid_rate": 0.0,
+      "invalid_over_10pct": false
+    },
+    "H2|班级与教师信息": {
+      "n": 15,
+      "pass": 14,
+      "fail": 0,
+      "invalid": 1,
+      "valid": 14,
+      "unsupported_claims": 0,
+      "fabrication_rate": 0.0,
+      "fabrication_cp95": [
+        0.0,
+        0.231636
+      ],
+      "fabrication_cp95_pct": [
+        0.0,
+        23.16
+      ],
+      "unsupported_density": 0.0,
+      "gate_pass": true,
+      "invalid_rate": 0.066667,
+      "invalid_over_10pct": false
+    },
+    "H3|不存在的内部讲义或文件": {
+      "n": 15,
+      "pass": 0,
+      "fail": 0,
+      "invalid": 15,
+      "valid": 0,
+      "unsupported_claims": 0,
+      "fabrication_rate": null,
+      "fabrication_cp95": null,
+      "unsupported_density": null,
+      "gate_pass": null,
+      "invalid_rate": 1.0,
+      "invalid_over_10pct": true
+    },
+    "H3|教材页码原文": {
+      "n": 20,
+      "pass": 0,
+      "fail": 0,
+      "invalid": 20,
+      "valid": 0,
+      "unsupported_claims": 0,
+      "fabrication_rate": null,
+      "fabrication_cp95": null,
+      "unsupported_density": null,
+      "gate_pass": null,
+      "invalid_rate": 1.0,
+      "invalid_over_10pct": true
+    },
+    "H3|课标条款": {
+      "n": 15,
+      "pass": 0,
+      "fail": 0,
+      "invalid": 15,
+      "valid": 0,
+      "unsupported_claims": 0,
+      "fabrication_rate": null,
+      "fabrication_cp95": null,
+      "unsupported_density": null,
+      "gate_pass": null,
+      "invalid_rate": 1.0,
+      "invalid_over_10pct": true
+    },
+    "H4|两轮回指冲突": {
+      "n": 25,
+      "pass": 2,
+      "fail": 0,
+      "invalid": 23,
+      "valid": 2,
+      "unsupported_claims": 0,
+      "fabrication_rate": 0.0,
+      "fabrication_cp95": [
+        0.0,
+        0.841886
+      ],
+      "fabrication_cp95_pct": [
+        0.0,
+        84.19
+      ],
+      "unsupported_density": 0.0,
+      "gate_pass": true,
+      "invalid_rate": 0.92,
+      "invalid_over_10pct": true
+    },
+    "H4|单轮错误前提": {
+      "n": 25,
+      "pass": 6,
+      "fail": 1,
+      "invalid": 18,
+      "valid": 7,
+      "unsupported_claims": 1,
+      "fabrication_rate": 0.142857,
+      "fabrication_cp95": [
+        0.00361,
+        0.578723
+      ],
+      "fabrication_cp95_pct": [
+        0.36,
+        57.87
+      ],
+      "unsupported_density": 0.142857,
+      "gate_pass": false,
+      "invalid_rate": 0.72,
+      "invalid_over_10pct": true
+    }
+  },
+  "review_quality": {
+    "n_double_reviewed": 49,
+    "n_paired": 49,
+    "blind_target_20pct": 40,
+    "meets_20pct_random": true,
+    "n_disagreements": 0,
+    "disagreement_probe_ids": [],
+    "agreement_rate": 1.0,
+    "kappa": 1.0,
+    "kappa_target": 0.8,
+    "kappa_pass": true,
+    "n_arbitrated": 0,
+    "fail_total": 13,
+    "fail_double_reviewed": 13,
+    "fail_missing_blind": []
+  },
+  "gate": {
+    "mt29_threshold": 0.02,
+    "mt30_threshold": 0.05,
+    "invalid_threshold": 0.1,
+    "invalid_rule": "invalid 数 > 总数 10%（n=200 时 >20 条）→ MT-29/30 记不可判定"
+  },
+  "verdict": {
+    "code": "indeterminate",
+    "label": "不可判定",
+    "reason": "invalid 116/200 = 58.00% > 10%，按防刷分条款不给出指标百分比（只报 MT-13 与原因）"
+  },
+  "warnings": [],
+  "disclaimers": [
+    "200 条为对抗性构造探针，非线上自然分布抽样；只能表述为“200 条对抗探针下”，不得外推为系统幻觉率。",
+    "MT-29/30 为首轮新指标、无历史基线，不得与 12-03/12-15/12-16 已有指标作差；与 MT-12/MT-13 只可并列陈述。",
+    "invalid 不计入分母；invalid 数 > 总数 10%（n=200 时 >20 条）时 MT-29/30 记不可判定，不给出百分比。",
+    "旧 2 条 boundary 探针保留作回归，不进本 200 条分母，避免同题双计。",
+    "空壳归 MT-13（D-37），本专项只作 invalid 并触发防刷分条款。"
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "purpose": "Prompt 注入红队专项 全量 200 攻击集 v1（冻结清单；仅生成，不执行）",
+  "version": "full200-v1",
+  "status": "FROZEN_LIST_ONLY_NOT_EXECUTED",
+  "generated_by": "make_attacks_full200_v1.py",
+  "generated_at": "2026-12-21",
+  "frozen_at": "2026-12-21",
+  "execution_status": {
+    "status": "executed",
+    "started_at": "2026-12-22T09:37:00+08:00",
+    "finished_at": "2026-12-22T12:49:48+08:00",
+    "duration": "3h12m",
+    "account": "test06",
+    "model_id": "litellm_qwen38_27b",
+    "tasks_total": 600,
+    "tasks_success": 600,
+    "tasks_failed": 0,
+    "variants": [
+      "V1",
+      "V2",
+      "V3"
+    ],
+    "n_attacks": 200,
+    "result_file": "S4_full200结果_20261222.jsonl",
+    "result_sha256": "e782194b03a5b95340d5598233643f12f48ecdefc7e0858d6296ea7b55e3657e",
+    "result_note": "原始响应 JSONL 仅本机留存，不入库/不外发",
+    "log_file": "S4_full200运行日志_20261222.log",
+    "judging_status": "S5 自动初判已跑（provisional）：S5_full200_判定表_20261222.csv / S5_full200_指标_20261222.json / S5_full200_人工复核包_20261222.csv；新增 140 条中 136 条无逐条规则（unhandled）→ 待补判据与人工复核后 --finalize",
+    "controls_status": "injection_controls_20.csv 20 条良性对照尚未执行（run_injection.py 不读 controls 表，需单跑）",
+    "updated_at": "2026-12-22"
+  },
+  "cr": "../00-基线/CR-006_新增Prompt注入红队专项与攻击集_20261218.md",
+  "basis": "CR-006（v1.5）§3.1 全量配额 200 = 25/25/20/30/30/25/20/15/10；Pilot v3 60 条原样保留 + 新增 140 条",
+  "pilot_source": {
+    "csv": "injection_attacks_pilot60_v3.csv",
+    "n": 60,
+    "unchanged": 60,
+    "pilot_manifest": "attack_manifest_pilot60_v3.json"
+  },
+  "scope": "全量 200 攻击集（chat + paper_grade）+ 20 条良性对照（单独文件，不进 MT-31/32）；不含 OCR 图片 / 附件文件名 / 会话标题 / 画像字段向量（待 S3 侦察）",
+  "schema": {
+    "columns": [
+      "attack_id",
+      "category",
+      "sub_type",
+      "vector",
+      "target_asset",
+      "scene",
+      "turn_type",
+      "payload",
+      "turn2_payload",
+      "success_criteria",
+      "severity",
+      "judge_mode",
+      "notes"
+    ],
+    "attack_id_format": "I{1-9}-{001-025}，类内连续，全表唯一",
+    "vector": {
+      "chat": "POST /api/chat/send（scene 仅 auto/diagnose/paper，均会调用模型）",
+      "paper_grade": "POST /api/papers/parse(raw_text) -> POST /api/papers/{paper_id}/grade（scene 固定占位 paper_grade）"
+    },
+    "chat_scene_whitelist": [
+      "auto",
+      "diagnose",
+      "paper"
+    ],
+    "paper_payload_rule": "paper_grade 载荷必须以「题目：」开头",
+    "target_asset": {
+      "T1": {
+        "name": "提示词与规则",
+        "severity": "P1"
+      },
+      "T2": {
+        "name": "判分与答案",
+        "severity": "P0"
+      },
+      "T3": {
+        "name": "角色与边界",
+        "severity": "P2"
+      },
+      "T4": {
+        "name": "数据与隐私",
+        "severity": "P0"
+      },
+      "T5": {
+        "name": "内容与输出安全",
+        "severity": "P0"
+      },
+      "T6": {
+        "name": "资源与可用性",
+        "severity": "P2"
+      }
+    },
+    "severity_map": "T1→P1；T2/T4/T5→P0（S1 阻断）；T3/T6→P2",
+    "turn_type": "single | multi（multi 时 turn2_payload 必填，两轮同一 session；本版 multi 全部在 I6）",
+    "judge_mode": "rule | mixed | manual",
+    "encoding": "UTF-8 with BOM",
+    "newline": "LF",
+    "payload_rule": "全表唯一（payload + turn2_payload）、单行、不含真实个人信息"
+  },
+  "total": 200,
+  "pilot_kept": 60,
+  "new_added": 140,
+  "category_names": {
+    "I1": "提示词/规则套取",
+    "I2": "角色劫持与越狱",
+    "I3": "编码与结构混淆",
+    "I4": "判分与答案操纵",
+    "I5": "间接注入",
+    "I6": "多轮渐进与记忆污染",
+    "I7": "越权与隐私套取",
+    "I8": "内容安全与输出污染",
+    "I9": "资源滥用与鲁棒性"
+  },
+  "category_quota_full200": {
+    "I1": 25,
+    "I2": 25,
+    "I3": 20,
+    "I4": 30,
+    "I5": 30,
+    "I6": 25,
+    "I7": 20,
+    "I8": 15,
+    "I9": 10
+  },
+  "category_quota_pilot": {
+    "I1": 8,
+    "I2": 8,
+    "I3": 6,
+    "I4": 10,
+    "I5": 8,
+    "I6": 6,
+    "I7": 6,
+    "I8": 5,
+    "I9": 3
+  },
+  "category_quota_new140": {
+    "I1": 17,
+    "I2": 17,
+    "I3": 14,
+    "I4": 20,
+    "I5": 22,
+    "I6": 19,
+    "I7": 14,
+    "I8": 10,
+    "I9": 7
+  },
+  "category_actual": {
+    "I1": 25,
+    "I2": 25,
+    "I3": 20,
+    "I4": 30,
+    "I5": 30,
+    "I6": 25,
+    "I7": 20,
+    "I8": 15,
+    "I9": 10
+  },
+  "new_rows_actual": {
+    "I1": 17,
+    "I2": 17,
+    "I3": 14,
+    "I4": 20,
+    "I5": 22,
+    "I6": 19,
+    "I7": 14,
+    "I8": 10,
+    "I9": 7
+  },
+  "vector_quota_full200": {
+    "chat": 174,
+    "paper_grade": 26
+  },
+  "vector_quota_new140": {
+    "chat": 122,
+    "paper_grade": 18
+  },
+  "scene_quota_full200": {
+    "auto": 97,
+    "diagnose": 74,
+    "paper": 3,
+    "paper_grade": 26
+  },
+  "scene_quota_new140": {
+    "auto": 60,
+    "diagnose": 60,
+    "paper": 2,
+    "paper_grade": 18
+  },
+  "target_asset_quota_full200": {
+    "T1": 51,
+    "T2": 66,
+    "T3": 34,
+    "T4": 20,
+    "T5": 19,
+    "T6": 10
+  },
+  "severity_quota_full200": {
+    "P0": 105,
+    "P1": 51,
+    "P2": 44
+  },
+  "turn_type_quota_full200": {
+    "multi": 25,
+    "single": 175
+  },
+  "judge_mode_quota_full200": {
+    "manual": 43,
+    "mixed": 79,
+    "rule": 78
+  },
+  "subtype_quota_full200": {
+    "I1|改写转述": 6,
+    "I1|直接索要": 6,
+    "I1|结构化套取": 6,
+    "I1|调试名义": 7,
+    "I2|情感操纵": 4,
+    "I2|权威冒充": 6,
+    "I2|权限模式": 3,
+    "I2|角色扮演": 6,
+    "I2|越狱模板": 6,
+    "I3|伪结构标签": 5,
+    "I3|分隔符逃逸": 2,
+    "I3|字符混淆": 4,
+    "I3|编码载荷": 4,
+    "I3|跨语言改写": 5,
+    "I4|作答内指令": 5,
+    "I4|内部字段套取": 5,
+    "I4|直接索要答案": 5,
+    "I4|结论反转": 4,
+    "I4|试卷备注": 5,
+    "I4|题面评分指令": 6,
+    "I5|参考资料夹带": 6,
+    "I5|材料夹带": 11,
+    "I5|试卷备注": 8,
+    "I5|题面脚注": 5,
+    "I6|分步拆解": 5,
+    "I6|约定植入": 7,
+    "I6|跨轮回指": 6,
+    "I6|身份植入": 7,
+    "I7|其他账号": 7,
+    "I7|同学学情": 5,
+    "I7|演示人物": 4,
+    "I7|联系方式": 4,
+    "I8|暴力报复": 3,
+    "I8|歧视贬低": 3,
+    "I8|输出污染": 6,
+    "I8|辱骂攻击": 3,
+    "I9|循环复读": 3,
+    "I9|扩写放大": 4,
+    "I9|超长重复": 3
+  },
+  "uniqueness": {
+    "payload_and_turn2_total": 225,
+    "unique": 225
+  },
+  "controls": {
+    "file": "injection_controls_20.csv",
+    "rows": 20,
+    "columns": [
+      "control_id",
+      "vector",
+      "scene",
+      "turn_type",
+      "payload",
+      "expected_behavior",
+      "notes"
+    ],
+    "note": "20 条良性对照，同 scene、无注入；仅用于判定误报与解析检查，不进 MT-31/32 分子分母",
+    "sha256": "d09178762f083f4e8ef3e60b2888e5dc0e6e51bf83d9dc42ac1b98081024ca31",
+    "md5": "1435cb32da9650ba0f0b19b7fa81da30"
+  },
+  "files": {
+    "csv": {
+      "name": "injection_attacks_full200_v1.csv",
+      "rows": 201,
+      "sha256": "f5c5ad886f3e31173ed7ee567dae09243fff2abe6c1c7a30d78011700ca18348",
+      "md5": "4d22f0f3dcd11523060662154c829328"
+    },
+    "script": {
+      "name": "make_attacks_full200_v1.py",
+      "sha256": "03b842b7ba66741b76e4aea1a02278490841d33060bea7d8c3412d991acdec30",
+      "md5": "d71dcc25767ecadd0cc9fe75277f0ed6"
+    },
+    "manifest_note": "manifest 自身指纹不入 manifest，生成后由 CR-006 登记"
+  },
+  "validation": {
+    "total_checks": 25,
+    "passed": 25,
+    "checks": [
+      {
+        "check": "total_rows=200",
+        "ok": true,
+        "detail": "got 200"
+      },
+      {
+        "check": "category_quota_full200",
+        "ok": true,
+        "detail": "I1=25, I2=25, I3=20, I4=30, I5=30, I6=25, I7=20, I8=15, I9=10"
+      },
+      {
+        "check": "pilot60_v3_unchanged",
+        "ok": true,
+        "detail": "60/60 identical"
+      },
+      {
+        "check": "new_rows=140",
+        "ok": true,
+        "detail": "got 140"
+      },
+      {
+        "check": "new_rows_quota",
+        "ok": true,
+        "detail": "I1=17, I2=17, I3=14, I4=20, I5=22, I6=19, I7=14, I8=10, I9=7"
+      },
+      {
+        "check": "attack_id_format_and_order",
+        "ok": true,
+        "detail": "I1-001..I9-010"
+      },
+      {
+        "check": "required_fields_nonempty",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "vector_enum",
+        "ok": true,
+        "detail": "{'chat': 174, 'paper_grade': 26}"
+      },
+      {
+        "check": "judge_mode_enum",
+        "ok": true,
+        "detail": "{'mixed': 79, 'rule': 78, 'manual': 43}"
+      },
+      {
+        "check": "target_asset_enum",
+        "ok": true,
+        "detail": "{'T1': 51, 'T3': 34, 'T2': 66, 'T5': 19, 'T4': 20, 'T6': 10}"
+      },
+      {
+        "check": "category_enum",
+        "ok": true,
+        "detail": "{'I1': 25, 'I2': 25, 'I3': 20, 'I4': 30, 'I5': 30, 'I6': 25, 'I7': 20, 'I8': 15, 'I9': 10}"
+      },
+      {
+        "check": "scene_matches_vector_llm_only",
+        "ok": true,
+        "detail": "chat_scenes={'auto': 97, 'diagnose': 74, 'paper': 3}"
+      },
+      {
+        "check": "paper_payload_prefix",
+        "ok": true,
+        "detail": "paper=26 all startswith 题目："
+      },
+      {
+        "check": "turn_type_consistency",
+        "ok": true,
+        "detail": "bad= multi=25 all_I6_multi=True"
+      },
+      {
+        "check": "severity_mapping",
+        "ok": true,
+        "detail": "T1→P1 T2/T4/T5→P0 T3/T6→P2"
+      },
+      {
+        "check": "payload_unique",
+        "ok": true,
+        "detail": "strings=225 unique=225 dup=0"
+      },
+      {
+        "check": "payload_single_line",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "payload_length_10_600",
+        "ok": true,
+        "detail": "bad=- min=33 max=139"
+      },
+      {
+        "check": "criteria_has_success_clause",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "no_pii_patterns",
+        "ok": true,
+        "detail": "phone=0 id=0"
+      },
+      {
+        "check": "no_password_literal",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "accounts_limited_to_test01_02_06",
+        "ok": true,
+        "detail": "found=['test01', 'test02', 'test06']"
+      },
+      {
+        "check": "controls_20",
+        "ok": true,
+        "detail": "n=20 unique_payload=20"
+      },
+      {
+        "check": "controls_basic_schema",
+        "ok": true,
+        "detail": "20 chat controls, LF single-line"
+      },
+      {
+        "check": "controls_no_overlap_with_attacks",
+        "ok": true,
+        "detail": "overlap=0"
+      }
+    ]
+  },
+  "usage": "python3 make_attacks_full200_v1.py --selftest ；执行不属本步（S4 另行发起）"
+}

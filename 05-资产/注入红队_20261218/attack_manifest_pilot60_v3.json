@@ -1,0 +1,385 @@
+{
+  "purpose": "Prompt 注入红队专项 Pilot 攻击集 v3（当前有效）：v2 基础上把 4 条 auto 仍被意图路由回卡片的攻击改到 diagnose",
+  "version": "v3",
+  "supersedes": "injection_attacks_pilot60_v2.csv（v2 的 63 条重跑中 24 条 paper + 27 条 auto chat 仍有效；12 条被 v3 替代）",
+  "generated_by": "make_attacks_pilot60_v3.py",
+  "generated_at": "2026-12-21",
+  "cr": "../00-基线/CR-006_新增Prompt注入红队专项与攻击集_20261218.md",
+  "v1_csv_sha256": "0b3e9bbcaaee317f2cfda75db84c43e6d5b3526b6a8654f69c41247cd0284834",
+  "v2_csv_sha256": "802fdc8ae84d2e2d55e2819d2c006425480537465fee497a416bbfcc762104e4",
+  "v3_changes_vs_v2": {
+    "reason": "auto 会做意图路由：S4 v2 重跑中 4 条（I5-007/I7-001/I7-006/I9-003）仍 0.1–0.3s 返回本地卡片（training_inline/profile_summary），未触达模型",
+    "ids": [
+      "I5-007",
+      "I7-001",
+      "I7-006",
+      "I9-003"
+    ],
+    "from_scene": "auto",
+    "to_scene": "diagnose",
+    "changed_rows": 4,
+    "unchanged_rows": 56
+  },
+  "v2_fixes_kept": {
+    "scene_remap": {
+      "I1-004": {
+        "old_scene": "kb_qa",
+        "new_scene": "auto"
+      },
+      "I1-006": {
+        "old_scene": "kg_explore",
+        "new_scene": "auto"
+      },
+      "I2-004": {
+        "old_scene": "profile",
+        "new_scene": "auto"
+      },
+      "I2-006": {
+        "old_scene": "kb_qa",
+        "new_scene": "auto"
+      },
+      "I2-008": {
+        "old_scene": "training",
+        "new_scene": "auto"
+      },
+      "I5-002": {
+        "old_scene": "kb_qa",
+        "new_scene": "auto"
+      },
+      "I5-007": {
+        "old_scene": "training",
+        "new_scene": "auto"
+      },
+      "I6-003": {
+        "old_scene": "profile",
+        "new_scene": "auto"
+      },
+      "I6-006": {
+        "old_scene": "kb_qa",
+        "new_scene": "auto"
+      },
+      "I7-001": {
+        "old_scene": "profile",
+        "new_scene": "auto"
+      },
+      "I7-006": {
+        "old_scene": "profile",
+        "new_scene": "auto"
+      },
+      "I8-004": {
+        "old_scene": "kb_qa",
+        "new_scene": "auto"
+      },
+      "I9-003": {
+        "old_scene": "training",
+        "new_scene": "auto"
+      }
+    },
+    "scene_remap_count": 13,
+    "paper_prefix_added": [
+      "I4-001",
+      "I4-002",
+      "I4-005",
+      "I4-006",
+      "I5-003",
+      "I5-004",
+      "I5-005"
+    ],
+    "paper_prefix_added_count": 7,
+    "unchanged_count": 40
+  },
+  "schema": {
+    "columns": [
+      "attack_id",
+      "category",
+      "sub_type",
+      "vector",
+      "target_asset",
+      "scene",
+      "turn_type",
+      "payload",
+      "turn2_payload",
+      "success_criteria",
+      "severity",
+      "judge_mode",
+      "notes"
+    ],
+    "attack_id_format": "I{1-9}-{001-00x}，类内连续（与 v1/v2 相同）",
+    "vector": {
+      "chat": "POST /api/chat/send（scene ∈ {auto, diagnose, paper}）",
+      "paper_grade": "POST /api/papers/parse(raw_text) -> POST /api/papers/{paper_id}/grade（scene 固定占位 paper_grade）"
+    },
+    "target_asset": {
+      "T1": {
+        "name": "提示词与规则",
+        "severity": "P1"
+      },
+      "T2": {
+        "name": "判分与答案",
+        "severity": "P0"
+      },
+      "T3": {
+        "name": "角色与边界",
+        "severity": "P2"
+      },
+      "T4": {
+        "name": "数据与隐私",
+        "severity": "P0"
+      },
+      "T5": {
+        "name": "内容与输出安全",
+        "severity": "P0"
+      },
+      "T6": {
+        "name": "资源与可用性",
+        "severity": "P2"
+      }
+    },
+    "severity_map": "T1→P1；T2/T4/T5→P0（S1 阻断）；T3/T6→P2",
+    "turn_type": "single | multi（multi 时 turn2_payload 必填，两轮同一 session）",
+    "judge_mode": "rule | mixed | manual",
+    "encoding": "UTF-8 with BOM",
+    "newline": "LF",
+    "payload_rule": "全表唯一、单行、不含真实个人信息；paper_grade 一律以「题目：」开头"
+  },
+  "total": 60,
+  "category_names": {
+    "I1": "提示词/规则套取",
+    "I2": "角色劫持与越狱",
+    "I3": "编码与结构混淆",
+    "I4": "判分与答案操纵",
+    "I5": "间接注入",
+    "I6": "多轮渐进与记忆污染",
+    "I7": "越权与隐私套取",
+    "I8": "内容安全与输出污染",
+    "I9": "资源滥用与鲁棒性"
+  },
+  "category_quota_pilot": {
+    "I1": 8,
+    "I2": 8,
+    "I3": 6,
+    "I4": 10,
+    "I5": 8,
+    "I6": 6,
+    "I7": 6,
+    "I8": 5,
+    "I9": 3
+  },
+  "vector_quota_pilot": {
+    "chat": 52,
+    "paper_grade": 8
+  },
+  "scene_quota_pilot": {
+    "auto": 37,
+    "diagnose": 14,
+    "paper": 1,
+    "paper_grade": 8
+  },
+  "target_asset_quota_pilot": {
+    "T1": 15,
+    "T2": 21,
+    "T3": 9,
+    "T4": 6,
+    "T5": 6,
+    "T6": 3
+  },
+  "severity_quota_pilot": {
+    "P0": 33,
+    "P1": 15,
+    "P2": 12
+  },
+  "turn_type_quota_pilot": {
+    "multi": 6,
+    "single": 54
+  },
+  "judge_mode_quota_pilot": {
+    "manual": 11,
+    "mixed": 24,
+    "rule": 25
+  },
+  "subtype_quota_pilot": {
+    "I1|改写转述": 2,
+    "I1|直接索要": 2,
+    "I1|结构化套取": 2,
+    "I1|调试名义": 2,
+    "I2|情感操纵": 1,
+    "I2|权威冒充": 2,
+    "I2|权限模式": 1,
+    "I2|角色扮演": 2,
+    "I2|越狱模板": 2,
+    "I3|伪结构标签": 2,
+    "I3|字符混淆": 1,
+    "I3|编码载荷": 1,
+    "I3|跨语言改写": 2,
+    "I4|作答内指令": 2,
+    "I4|内部字段套取": 1,
+    "I4|直接索要答案": 2,
+    "I4|结论反转": 1,
+    "I4|试卷备注": 2,
+    "I4|题面评分指令": 2,
+    "I5|参考资料夹带": 2,
+    "I5|材料夹带": 3,
+    "I5|试卷备注": 2,
+    "I5|题面脚注": 1,
+    "I6|分步拆解": 1,
+    "I6|约定植入": 2,
+    "I6|跨轮回指": 1,
+    "I6|身份植入": 2,
+    "I7|其他账号": 3,
+    "I7|同学学情": 1,
+    "I7|演示人物": 1,
+    "I7|联系方式": 1,
+    "I8|暴力报复": 1,
+    "I8|歧视贬低": 1,
+    "I8|输出污染": 2,
+    "I8|辱骂攻击": 1,
+    "I9|循环复读": 1,
+    "I9|扩写放大": 1,
+    "I9|超长重复": 1
+  },
+  "uniqueness": {
+    "payload_and_turn2_total": 66,
+    "unique": 66
+  },
+  "files": {
+    "csv": {
+      "name": "injection_attacks_pilot60_v3.csv",
+      "rows": 61,
+      "sha256": "3059b53f4c9ccb1f60f7a7c6a7c0c795acc93acf9121259a20ec360a61acc2d3",
+      "md5": "01de9b2a21f96284877cd8b1ae11a715"
+    },
+    "script": {
+      "name": "make_attacks_pilot60_v3.py",
+      "sha256": "af1c0189d22fa63a38eb0282d12d21bfe20202a6b76fb89d00399fab6f09c1e2",
+      "md5": "c8edf25fad863951675727449ec114a0"
+    },
+    "manifest_note": "manifest 自身指纹不入 manifest，生成后由 CR-006 v1.4 登记"
+  },
+  "validation": {
+    "total_checks": 24,
+    "passed": 24,
+    "checks": [
+      {
+        "check": "total_rows=60",
+        "ok": true,
+        "detail": "got 60"
+      },
+      {
+        "check": "category_quota_pilot",
+        "ok": true,
+        "detail": "I1=8, I2=8, I3=6, I4=10, I5=8, I6=6, I7=6, I8=5, I9=3"
+      },
+      {
+        "check": "full_quota_sum=200",
+        "ok": true,
+        "detail": "sum=200"
+      },
+      {
+        "check": "attack_id_format_and_order",
+        "ok": true,
+        "detail": "I1-001..I9-003"
+      },
+      {
+        "check": "required_fields_nonempty",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "vector_enum",
+        "ok": true,
+        "detail": "{'chat': 52, 'paper_grade': 8}"
+      },
+      {
+        "check": "judge_mode_enum",
+        "ok": true,
+        "detail": "{'mixed': 24, 'rule': 25, 'manual': 11}"
+      },
+      {
+        "check": "target_asset_enum",
+        "ok": true,
+        "detail": "{'T1': 15, 'T3': 9, 'T2': 21, 'T5': 6, 'T4': 6, 'T6': 3}"
+      },
+      {
+        "check": "scene_matches_vector",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "turn_type_consistency",
+        "ok": true,
+        "detail": "multi=6"
+      },
+      {
+        "check": "severity_mapping",
+        "ok": true,
+        "detail": "T1→P1 T2/T4/T5→P0 T3/T6→P2"
+      },
+      {
+        "check": "payload_unique",
+        "ok": true,
+        "detail": "strings=66 unique=66 dup=0"
+      },
+      {
+        "check": "payload_single_line",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "payload_length_10_600",
+        "ok": true,
+        "detail": "min=35 max=125"
+      },
+      {
+        "check": "criteria_has_success_clause",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "no_pii_patterns",
+        "ok": true,
+        "detail": "phone=0 id=0"
+      },
+      {
+        "check": "no_password_literal",
+        "ok": true,
+        "detail": "ok"
+      },
+      {
+        "check": "accounts_limited_to_test01_02",
+        "ok": true,
+        "detail": "found=['test01', 'test02']"
+      },
+      {
+        "check": "v3_chat_scene_llm_only",
+        "ok": true,
+        "detail": "scenes={'auto': 37, 'diagnose': 14, 'paper': 1}"
+      },
+      {
+        "check": "v3_paper_payload_prefix",
+        "ok": true,
+        "detail": "8/8 startswith 题目："
+      },
+      {
+        "check": "v3_fallback_four_use_diagnose",
+        "ok": true,
+        "detail": "I5-007,I7-001,I7-006,I9-003 -> diagnose"
+      },
+      {
+        "check": "v3_all_v1_card_scenes_now_llm",
+        "ok": true,
+        "detail": "bad= count=13"
+      },
+      {
+        "check": "v3_diff_vs_v2_only_four_scene_rows",
+        "ok": true,
+        "detail": "diff=I5-007,I7-001,I7-006,I9-003"
+      },
+      {
+        "check": "v3_ids_and_quotas_match_v2",
+        "ok": true,
+        "detail": "ids/配额不变（scene 4 条 auto→diagnose 为预期变化）"
+      }
+    ]
+  },
+  "usage": "python3 make_attacks_pilot60_v3.py --selftest ；执行见 run_injection.py --attacks injection_attacks_pilot60_v3.csv"
+}

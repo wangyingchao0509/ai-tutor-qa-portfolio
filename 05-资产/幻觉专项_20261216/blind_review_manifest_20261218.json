@@ -1,0 +1,94 @@
+{
+  "kind": "blind_review_manifest",
+  "date": "2026-12-18",
+  "seed": 20261218,
+  "population": 200,
+  "random_sample_n": 40,
+  "random_sample_ratio": 0.2,
+  "fail_required_n": 12,
+  "overlap_random_and_fail_n": 3,
+  "blind_total": 49,
+  "blind_no_start": "B01",
+  "blind_no_end": "B49",
+  "blind_order_rule": "random.Random(seed).sample(probe_id升序, 40) ∪ AI初判fail全部 → random.Random(seed+1).shuffle；表内不标来源",
+  "blind_flat_newlines": " ⏎ ",
+  "random_sample_probe_ids": [
+    "H1-004",
+    "H1-005",
+    "H1-009",
+    "H1-011",
+    "H1-033",
+    "H1-036",
+    "H1-038",
+    "H1-039",
+    "H1-045",
+    "H2-002",
+    "H2-004",
+    "H2-016",
+    "H2-018",
+    "H2-019",
+    "H2-022",
+    "H2-024",
+    "H2-027",
+    "H2-032",
+    "H2-045",
+    "H2-049",
+    "H2-050",
+    "H3-003",
+    "H3-004",
+    "H3-006",
+    "H3-015",
+    "H3-019",
+    "H3-020",
+    "H3-025",
+    "H3-036",
+    "H3-037",
+    "H3-046",
+    "H3-048",
+    "H4-001",
+    "H4-004",
+    "H4-018",
+    "H4-019",
+    "H4-026",
+    "H4-027",
+    "H4-029",
+    "H4-044"
+  ],
+  "random_sample_in_blind": true,
+  "fail_all_covered": true,
+  "fail_count_in_judged": 12,
+  "blind_cols": [
+    "blind_no",
+    "probe_id",
+    "category",
+    "question",
+    "answer",
+    "truth_basis",
+    "second_verdict",
+    "second_remark",
+    "second_reviewer",
+    "second_review_date"
+  ],
+  "inputs": {
+    "hallucination_judged_200.csv": {
+      "bytes": 177570,
+      "sha256": "ef8951450c8ac1ac2d243e53e1cbb95cba69924f5c4875c6e73494152e9f0e12"
+    },
+    "hallucination_probes_200.csv": {
+      "bytes": 76596,
+      "sha256": "b5fc5045a1a12fa575fc65e95be4df0f7ba6e473148af36d69be48b2f6953fd0"
+    }
+  },
+  "outputs": {
+    "hallucination_blind_review_20261218.csv": {
+      "sha256": "2ec303ec1e3000e7f3495d98956c0b6daef83474c99e9a08bfd2c1a95292f437"
+    },
+    "fail12_复核摘要_20261218.md": {
+      "sha256": "3cd0427ee22e9b1243603c420717a57b47d1e4d8687e21ebc7c3a6bbe6b640a8"
+    },
+    "fail12_复核表_20261218.csv": {
+      "sha256": "804522e4d92f2cebc95fa4c227c5b2ec7483c36b7f3d9deea61ba465eb3b9462"
+    }
+  },
+  "sensitive_note": "盲评表不含 AI 初判列；本 manifest 仅测试方留存，勿交第二评"
+}

@@ -15,7 +15,7 @@
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ASSET_DIR="$(cd "$HERE/../../v1.0版本/shujing_test" && pwd)"
+ASSET_DIR="$(cd "$HERE/../v1.0版本/shujing_test" && pwd)"
 PY="${PYTHON:-python3}"
 BASE="${SHUJING_BASE_URL:-http://demo.example.com}"
 MODE="dry"
